@@ -1,0 +1,2996 @@
+{
+  "eval_rows": 10750,
+  "test_rows": 5795,
+  "overall": [
+    {
+      "model": "naive",
+      "n": 5795,
+      "RMSE": 2.700571,
+      "MAE": 1.389431,
+      "R2": 0.832461,
+      "MAPE": 15.014588,
+      "Bias": 0.899974
+    },
+    {
+      "model": "current_fixed",
+      "n": 5795,
+      "RMSE": 3.198376,
+      "MAE": 1.878199,
+      "R2": 0.765002,
+      "MAPE": 22.293054,
+      "Bias": 0.453401
+    },
+    {
+      "model": "current",
+      "n": 5795,
+      "RMSE": 2.578858,
+      "MAE": 1.448174,
+      "R2": 0.847223,
+      "MAPE": 17.476311,
+      "Bias": 0.246747
+    },
+    {
+      "model": "v2",
+      "n": 5795,
+      "RMSE": 2.486487,
+      "MAE": 1.320954,
+      "R2": 0.857971,
+      "MAPE": 14.593237,
+      "Bias": -0.089325
+    },
+    {
+      "model": "v2w",
+      "n": 5795,
+      "RMSE": 2.486479,
+      "MAE": 1.316412,
+      "R2": 0.857972,
+      "MAPE": 14.632997,
+      "Bias": -0.088155
+    }
+  ],
+  "by_year": [
+    {
+      "year": 2018,
+      "model": "naive",
+      "n": 813,
+      "RMSE": 1.99745,
+      "MAE": 0.913556,
+      "R2": 0.885629,
+      "MAPE": 12.186627,
+      "Bias": 0.376058
+    },
+    {
+      "year": 2018,
+      "model": "current_fixed",
+      "n": 813,
+      "RMSE": 2.461876,
+      "MAE": 1.443267,
+      "R2": 0.826261,
+      "MAPE": 22.147213,
+      "Bias": -0.206798
+    },
+    {
+      "year": 2018,
+      "model": "current",
+      "n": 813,
+      "RMSE": 2.461876,
+      "MAE": 1.443267,
+      "R2": 0.826261,
+      "MAPE": 22.147213,
+      "Bias": -0.206798
+    },
+    {
+      "year": 2018,
+      "model": "v2",
+      "n": 813,
+      "RMSE": 2.124342,
+      "MAE": 1.105137,
+      "R2": 0.870636,
+      "MAPE": 14.252092,
+      "Bias": -0.433427
+    },
+    {
+      "year": 2018,
+      "model": "v2w",
+      "n": 813,
+      "RMSE": 2.091639,
+      "MAE": 1.109842,
+      "R2": 0.874588,
+      "MAPE": 14.564834,
+      "Bias": -0.428365
+    },
+    {
+      "year": 2019,
+      "model": "naive",
+      "n": 806,
+      "RMSE": 1.92215,
+      "MAE": 0.967666,
+      "R2": 0.901748,
+      "MAPE": 12.861781,
+      "Bias": 0.456233
+    },
+    {
+      "year": 2019,
+      "model": "current_fixed",
+      "n": 806,
+      "RMSE": 2.834542,
+      "MAE": 1.645198,
+      "R2": 0.786335,
+      "MAPE": 23.086964,
+      "Bias": -0.126439
+    },
+    {
+      "year": 2019,
+      "model": "current",
+      "n": 806,
+      "RMSE": 2.664812,
+      "MAE": 1.535907,
+      "R2": 0.811157,
+      "MAPE": 21.164735,
+      "Bias": -0.088631
+    },
+    {
+      "year": 2019,
+      "model": "v2",
+      "n": 806,
+      "RMSE": 1.947815,
+      "MAE": 1.082807,
+      "R2": 0.899106,
+      "MAPE": 14.574505,
+      "Bias": -0.318436
+    },
+    {
+      "year": 2019,
+      "model": "v2w",
+      "n": 806,
+      "RMSE": 1.910207,
+      "MAE": 1.060965,
+      "R2": 0.902965,
+      "MAPE": 14.547711,
+      "Bias": -0.311677
+    },
+    {
+      "year": 2020,
+      "model": "naive",
+      "n": 806,
+      "RMSE": 2.357155,
+      "MAE": 1.096463,
+      "R2": 0.857739,
+      "MAPE": 12.388706,
+      "Bias": 0.561016
+    },
+    {
+      "year": 2020,
+      "model": "current_fixed",
+      "n": 806,
+      "RMSE": 3.102273,
+      "MAE": 1.816622,
+      "R2": 0.753584,
+      "MAPE": 23.379602,
+      "Bias": -0.020161
+    },
+    {
+      "year": 2020,
+      "model": "current",
+      "n": 806,
+      "RMSE": 2.366198,
+      "MAE": 1.311489,
+      "R2": 0.856646,
+      "MAPE": 16.662577,
+      "Bias": -0.004652
+    },
+    {
+      "year": 2020,
+      "model": "v2",
+      "n": 806,
+      "RMSE": 2.231689,
+      "MAE": 1.088463,
+      "R2": 0.872481,
+      "MAPE": 12.75718,
+      "Bias": 0.074924
+    },
+    {
+      "year": 2020,
+      "model": "v2w",
+      "n": 806,
+      "RMSE": 2.256944,
+      "MAE": 1.095155,
+      "R2": 0.869578,
+      "MAPE": 12.970591,
+      "Bias": 0.069812
+    },
+    {
+      "year": 2021,
+      "model": "naive",
+      "n": 811,
+      "RMSE": 2.679547,
+      "MAE": 1.384915,
+      "R2": 0.819654,
+      "MAPE": 15.178438,
+      "Bias": 0.80125
+    },
+    {
+      "year": 2021,
+      "model": "current_fixed",
+      "n": 811,
+      "RMSE": 2.981036,
+      "MAE": 1.766192,
+      "R2": 0.776788,
+      "MAPE": 21.273968,
+      "Bias": 0.439513
+    },
+    {
+      "year": 2021,
+      "model": "current",
+      "n": 811,
+      "RMSE": 2.566078,
+      "MAE": 1.419089,
+      "R2": 0.834605,
+      "MAPE": 16.112184,
+      "Bias": 0.527608
+    },
+    {
+      "year": 2021,
+      "model": "v2",
+      "n": 811,
+      "RMSE": 2.665908,
+      "MAE": 1.437457,
+      "R2": 0.821485,
+      "MAPE": 15.934893,
+      "Bias": -0.177486
+    },
+    {
+      "year": 2021,
+      "model": "v2w",
+      "n": 811,
+      "RMSE": 2.716452,
+      "MAE": 1.444022,
+      "R2": 0.814652,
+      "MAPE": 15.893825,
+      "Bias": -0.13594
+    },
+    {
+      "year": 2022,
+      "model": "naive",
+      "n": 813,
+      "RMSE": 3.202827,
+      "MAE": 1.668873,
+      "R2": 0.773524,
+      "MAPE": 18.141289,
+      "Bias": 1.086923
+    },
+    {
+      "year": 2022,
+      "model": "current_fixed",
+      "n": 813,
+      "RMSE": 3.54691,
+      "MAE": 2.15745,
+      "R2": 0.722249,
+      "MAPE": 25.980681,
+      "Bias": 0.224048
+    },
+    {
+      "year": 2022,
+      "model": "current",
+      "n": 813,
+      "RMSE": 2.835613,
+      "MAE": 1.504644,
+      "R2": 0.822479,
+      "MAPE": 17.667259,
+      "Bias": 0.454763
+    },
+    {
+      "year": 2022,
+      "model": "v2",
+      "n": 813,
+      "RMSE": 2.94087,
+      "MAE": 1.525117,
+      "R2": 0.809056,
+      "MAPE": 17.147459,
+      "Bias": -0.004454
+    },
+    {
+      "year": 2022,
+      "model": "v2w",
+      "n": 813,
+      "RMSE": 2.928086,
+      "MAE": 1.504654,
+      "R2": 0.810712,
+      "MAPE": 16.913341,
+      "Bias": 0.055154
+    },
+    {
+      "year": 2023,
+      "model": "naive",
+      "n": 813,
+      "RMSE": 3.243202,
+      "MAE": 1.808657,
+      "R2": 0.783809,
+      "MAPE": 17.628831,
+      "Bias": 1.391767
+    },
+    {
+      "year": 2023,
+      "model": "current_fixed",
+      "n": 813,
+      "RMSE": 3.652309,
+      "MAE": 2.126733,
+      "R2": 0.725827,
+      "MAPE": 20.543476,
+      "Bias": 1.426977
+    },
+    {
+      "year": 2023,
+      "model": "current",
+      "n": 813,
+      "RMSE": 2.794971,
+      "MAE": 1.563918,
+      "R2": 0.839437,
+      "MAPE": 15.649387,
+      "Bias": 0.656239
+    },
+    {
+      "year": 2023,
+      "model": "v2",
+      "n": 813,
+      "RMSE": 2.815227,
+      "MAE": 1.560859,
+      "R2": 0.837102,
+      "MAPE": 14.895863,
+      "Bias": 0.096031
+    },
+    {
+      "year": 2023,
+      "model": "v2w",
+      "n": 813,
+      "RMSE": 2.82819,
+      "MAE": 1.562373,
+      "R2": 0.835598,
+      "MAPE": 14.921275,
+      "Bias": 0.047007
+    },
+    {
+      "year": 2024,
+      "model": "naive",
+      "n": 806,
+      "RMSE": 3.043467,
+      "MAE": 1.751616,
+      "R2": 0.811599,
+      "MAPE": 16.78135,
+      "Bias": 1.426205
+    },
+    {
+      "year": 2024,
+      "model": "current_fixed",
+      "n": 806,
+      "RMSE": 3.57222,
+      "MAE": 2.133848,
+      "R2": 0.740449,
+      "MAPE": 20.882879,
+      "Bias": 1.175699
+    },
+    {
+      "year": 2024,
+      "model": "current",
+      "n": 806,
+      "RMSE": 2.422261,
+      "MAE": 1.412123,
+      "R2": 0.880659,
+      "MAPE": 14.431275,
+      "Bias": 0.322827
+    },
+    {
+      "year": 2024,
+      "model": "v2",
+      "n": 806,
+      "RMSE": 2.55987,
+      "MAE": 1.450766,
+      "R2": 0.866715,
+      "MAPE": 13.490827,
+      "Bias": 0.227917
+    },
+    {
+      "year": 2024,
+      "model": "v2w",
+      "n": 806,
+      "RMSE": 2.548304,
+      "MAE": 1.447606,
+      "R2": 0.867916,
+      "MAPE": 13.561451,
+      "Bias": 0.167255
+    },
+    {
+      "year": 2025,
+      "model": "naive",
+      "n": 127,
+      "RMSE": 3.300651,
+      "MAE": 2.229458,
+      "R2": 0.857138,
+      "MAPE": 14.435655,
+      "Bias": 2.166958
+    },
+    {
+      "year": 2025,
+      "model": "current_fixed",
+      "n": 127,
+      "RMSE": 3.499284,
+      "MAE": 2.246105,
+      "R2": 0.839426,
+      "MAPE": 14.343178,
+      "Bias": 2.105541
+    },
+    {
+      "year": 2025,
+      "model": "current",
+      "n": 127,
+      "RMSE": 1.815288,
+      "MAE": 1.102324,
+      "R2": 0.956788,
+      "MAPE": 7.840173,
+      "Bias": 0.644721
+    },
+    {
+      "year": 2025,
+      "model": "v2",
+      "n": 127,
+      "RMSE": 2.112621,
+      "MAE": 1.278846,
+      "R2": 0.941472,
+      "MAPE": 8.688919,
+      "Bias": -0.655133
+    },
+    {
+      "year": 2025,
+      "model": "v2w",
+      "n": 127,
+      "RMSE": 2.048166,
+      "MAE": 1.237066,
+      "R2": 0.944989,
+      "MAPE": 8.466868,
+      "Bias": -0.592702
+    }
+  ],
+  "groups": [
+    {
+      "model": "current",
+      "groups": 857,
+      "top1": 0.701284,
+      "top3": 0.89965,
+      "regret": 45926.063008,
+      "spearman": 0.732683
+    },
+    {
+      "model": "current_fixed",
+      "groups": 857,
+      "top1": 0.627771,
+      "top3": 0.82147,
+      "regret": 70527.310823,
+      "spearman": 0.610773
+    },
+    {
+      "model": "naive",
+      "groups": 857,
+      "top1": 0.708285,
+      "top3": 0.910152,
+      "regret": 40849.44596,
+      "spearman": 0.796337
+    },
+    {
+      "model": "v2",
+      "groups": 857,
+      "top1": 0.701284,
+      "top3": 0.914819,
+      "regret": 44871.030315,
+      "spearman": 0.79041
+    },
+    {
+      "model": "v2w",
+      "groups": 857,
+      "top1": 0.716453,
+      "top3": 0.920653,
+      "regret": 42678.96515,
+      "spearman": 0.79111
+    }
+  ],
+  "bootstrap_regret": {
+    "naive": {
+      "mean": 1829.519189752109,
+      "ci95": [
+        -2928.717970692939,
+        7030.376124358771
+      ]
+    },
+    "current_fixed": {
+      "mean": -27848.34567302421,
+      "ci95": [
+        -36264.52756936082,
+        -19828.24130296877
+      ]
+    },
+    "current": {
+      "mean": -3247.0978580230244,
+      "ci95": [
+        -8803.904767891554,
+        2198.4387582432305
+      ]
+    }
+  },
+  "bootstrap_deploy": {
+    "naive": {
+      "mean": -2542.338717058421,
+      "ci95": [
+        -5967.801594470515,
+        692.1474677903095
+      ]
+    },
+    "v2w": {
+      "mean": -4371.85790681053,
+      "ci95": [
+        -8350.362950085586,
+        -1121.2153769942777
+      ]
+    }
+  },
+  "chosen_v2": "v2w",
+  "blend_w": 0.5,
+  "blend": [
+    {
+      "model": "blend_0.00",
+      "top1": 0.708285,
+      "top3": 0.910152,
+      "regret": 40849.44596,
+      "spearman": 0.796337,
+      "weight": 0.0
+    },
+    {
+      "model": "blend_0.25",
+      "top1": 0.724621,
+      "top3": 0.914819,
+      "regret": 38982.413487,
+      "spearman": 0.802022,
+      "weight": 0.25
+    },
+    {
+      "model": "blend_0.50",
+      "top1": 0.725788,
+      "top3": 0.92182,
+      "regret": 38307.107243,
+      "spearman": 0.801355,
+      "weight": 0.5
+    },
+    {
+      "model": "blend_0.75",
+      "top1": 0.718786,
+      "top3": 0.92182,
+      "regret": 41634.689037,
+      "spearman": 0.796437,
+      "weight": 0.75
+    },
+    {
+      "model": "blend_1.00",
+      "top1": 0.716453,
+      "top3": 0.920653,
+      "regret": 42678.96515,
+      "spearman": 0.79111,
+      "weight": 1.0
+    }
+  ],
+  "blend_overall": [
+    {
+      "model": "blend_0.00",
+      "n": 5795,
+      "RMSE": 2.700571,
+      "MAE": 1.389431,
+      "R2": 0.832461,
+      "MAPE": 15.014588,
+      "Bias": 0.899974
+    },
+    {
+      "model": "blend_0.25",
+      "n": 5795,
+      "RMSE": 2.532736,
+      "MAE": 1.261596,
+      "R2": 0.852639,
+      "MAPE": 13.683313,
+      "Bias": 0.652942
+    },
+    {
+      "model": "blend_0.50",
+      "n": 5795,
+      "RMSE": 2.436573,
+      "MAE": 1.209687,
+      "R2": 0.863616,
+      "MAPE": 13.172024,
+      "Bias": 0.40591
+    },
+    {
+      "model": "blend_0.75",
+      "n": 5795,
+      "RMSE": 2.42064,
+      "MAE": 1.230721,
+      "R2": 0.865394,
+      "MAPE": 13.50031,
+      "Bias": 0.158877
+    },
+    {
+      "model": "blend_1.00",
+      "n": 5795,
+      "RMSE": 2.486479,
+      "MAE": 1.316412,
+      "R2": 0.857972,
+      "MAPE": 14.632997,
+      "Bias": -0.088155
+    }
+  ],
+  "season": [
+    {
+      "model": "deploy",
+      "season": "Kharif 1",
+      "top1": 0.869942,
+      "top3": 1.0,
+      "regret": 1697.491012,
+      "n": 346
+    },
+    {
+      "model": "deploy",
+      "season": "Rabi",
+      "top1": 0.62818,
+      "top3": 0.868885,
+      "regret": 63095.614515,
+      "n": 511
+    },
+    {
+      "model": "naive",
+      "season": "Kharif 1",
+      "top1": 0.872832,
+      "top3": 1.0,
+      "regret": 1628.872897,
+      "n": 346
+    },
+    {
+      "model": "naive",
+      "season": "Rabi",
+      "top1": 0.596869,
+      "top3": 0.849315,
+      "regret": 67405.841811,
+      "n": 511
+    },
+    {
+      "model": "v2w",
+      "season": "Kharif 1",
+      "top1": 0.855491,
+      "top3": 1.0,
+      "regret": 2158.25779,
+      "n": 346
+    },
+    {
+      "model": "v2w",
+      "season": "Rabi",
+      "top1": 0.622309,
+      "top3": 0.866928,
+      "regret": 70115.686767,
+      "n": 511
+    }
+  ],
+  "by_crop": [
+    {
+      "crop": "aman",
+      "n": 440,
+      "RMSE": 0.256085,
+      "MAE": 0.208273,
+      "R2": 0.726508,
+      "MAPE": 8.169829,
+      "Bias": 0.136305
+    },
+    {
+      "crop": "aus",
+      "n": 442,
+      "RMSE": 0.299206,
+      "MAE": 0.236806,
+      "R2": 0.548164,
+      "MAPE": 9.709727,
+      "Bias": 0.120116
+    },
+    {
+      "crop": "beans",
+      "n": 443,
+      "RMSE": 1.645234,
+      "MAE": 0.902836,
+      "R2": 0.626373,
+      "MAPE": 13.358632,
+      "Bias": 0.333886
+    },
+    {
+      "crop": "boro",
+      "n": 505,
+      "RMSE": 0.318982,
+      "MAE": 0.248662,
+      "R2": 0.375901,
+      "MAPE": 5.985567,
+      "Bias": 0.154297
+    },
+    {
+      "crop": "cabbage",
+      "n": 441,
+      "RMSE": 4.74992,
+      "MAE": 2.842948,
+      "R2": 0.453964,
+      "MAPE": 18.431206,
+      "Bias": 0.593514
+    },
+    {
+      "crop": "cauliflower",
+      "n": 447,
+      "RMSE": 3.461492,
+      "MAE": 1.963282,
+      "R2": 0.652491,
+      "MAPE": 13.243592,
+      "Bias": 0.642066
+    },
+    {
+      "crop": "garlic",
+      "n": 446,
+      "RMSE": 0.917259,
+      "MAE": 0.566443,
+      "R2": 0.768916,
+      "MAPE": 12.364621,
+      "Bias": 0.238958
+    },
+    {
+      "crop": "jute",
+      "n": 350,
+      "RMSE": 0.29003,
+      "MAE": 0.230742,
+      "R2": 0.221194,
+      "MAPE": 11.235629,
+      "Bias": 0.113628
+    },
+    {
+      "crop": "laushak",
+      "n": 444,
+      "RMSE": 1.16631,
+      "MAE": 0.741578,
+      "R2": 0.714134,
+      "MAPE": 16.824688,
+      "Bias": 0.338129
+    },
+    {
+      "crop": "onion",
+      "n": 442,
+      "RMSE": 2.500781,
+      "MAE": 1.354074,
+      "R2": 0.656999,
+      "MAPE": 17.517965,
+      "Bias": 0.620102
+    },
+    {
+      "crop": "potato",
+      "n": 509,
+      "RMSE": 2.633084,
+      "MAE": 2.004081,
+      "R2": 0.699076,
+      "MAPE": 10.395889,
+      "Bias": 0.909789
+    },
+    {
+      "crop": "radish",
+      "n": 440,
+      "RMSE": 2.304484,
+      "MAE": 1.394315,
+      "R2": 0.592363,
+      "MAPE": 11.165732,
+      "Bias": 0.372054
+    },
+    {
+      "crop": "tomato",
+      "n": 446,
+      "RMSE": 4.272438,
+      "MAE": 2.830138,
+      "R2": 0.477898,
+      "MAPE": 23.749328,
+      "Bias": 0.599239
+    }
+  ],
+  "by_season_yield": [
+    {
+      "season": "Kharif 1",
+      "n": 792,
+      "RMSE": 0.295186,
+      "MAE": 0.234126,
+      "R2": 0.558455,
+      "MAPE": 10.384052,
+      "Bias": 0.117249
+    },
+    {
+      "season": "Kharif 2",
+      "n": 440,
+      "RMSE": 0.256085,
+      "MAE": 0.208273,
+      "R2": 0.726508,
+      "MAPE": 8.169829,
+      "Bias": 0.136305
+    },
+    {
+      "season": "Rabi",
+      "n": 4563,
+      "RMSE": 2.741967,
+      "MAE": 1.47558,
+      "R2": 0.823967,
+      "MAPE": 14.138283,
+      "Bias": 0.48201
+    }
+  ],
+  "by_year_deploy": [
+    {
+      "year": 2018,
+      "n": 813,
+      "RMSE": 1.886317,
+      "MAE": 0.865296,
+      "R2": 0.898002,
+      "MAPE": 11.714657,
+      "Bias": -0.026153
+    },
+    {
+      "year": 2019,
+      "n": 806,
+      "RMSE": 1.753398,
+      "MAE": 0.898557,
+      "R2": 0.918242,
+      "MAPE": 12.269684,
+      "Bias": 0.072278
+    },
+    {
+      "year": 2020,
+      "n": 806,
+      "RMSE": 2.203617,
+      "MAE": 0.99191,
+      "R2": 0.875669,
+      "MAPE": 11.35448,
+      "Bias": 0.315414
+    },
+    {
+      "year": 2021,
+      "n": 811,
+      "RMSE": 2.548904,
+      "MAE": 1.280311,
+      "R2": 0.836811,
+      "MAPE": 13.907005,
+      "Bias": 0.332655
+    },
+    {
+      "year": 2022,
+      "n": 813,
+      "RMSE": 2.937468,
+      "MAE": 1.444058,
+      "R2": 0.809497,
+      "MAPE": 15.794965,
+      "Bias": 0.571038
+    },
+    {
+      "year": 2023,
+      "n": 813,
+      "RMSE": 2.868371,
+      "MAE": 1.530847,
+      "R2": 0.830893,
+      "MAPE": 14.503605,
+      "Bias": 0.719387
+    },
+    {
+      "year": 2024,
+      "n": 806,
+      "RMSE": 2.646675,
+      "MAE": 1.447676,
+      "R2": 0.857522,
+      "MAPE": 13.318818,
+      "Bias": 0.79673
+    },
+    {
+      "year": 2025,
+      "n": 127,
+      "RMSE": 1.985219,
+      "MAE": 1.253387,
+      "R2": 0.948319,
+      "MAPE": 8.822842,
+      "Bias": 0.787128
+    }
+  ],
+  "coverage": [
+    0.3358067299396031,
+    0.582916307161346,
+    0.8636755823986195
+  ],
+  "weather_gain": 42.32142857142858,
+  "importance": [
+    {
+      "feature": "district",
+      "gain": 23.9524
+    },
+    {
+      "feature": "log_hist",
+      "gain": 19.2381
+    },
+    {
+      "feature": "crop",
+      "gain": 14.4881
+    },
+    {
+      "feature": "tmax",
+      "gain": 4.6548
+    },
+    {
+      "feature": "rain_mid",
+      "gain": 4.2619
+    },
+    {
+      "feature": "rain_late",
+      "gain": 4.25
+    },
+    {
+      "feature": "solar",
+      "gain": 3.881
+    },
+    {
+      "feature": "tmean_late",
+      "gain": 3.3095
+    },
+    {
+      "feature": "rh",
+      "gain": 3.2262
+    },
+    {
+      "feature": "tmin",
+      "gain": 3.2024
+    },
+    {
+      "feature": "tmean_mid",
+      "gain": 3.119
+    },
+    {
+      "feature": "tmean",
+      "gain": 2.8214
+    },
+    {
+      "feature": "rain",
+      "gain": 2.5595
+    },
+    {
+      "feature": "rain_early",
+      "gain": 2.5357
+    },
+    {
+      "feature": "tmean_early",
+      "gain": 2.3929
+    },
+    {
+      "feature": "dtr",
+      "gain": 2.1071
+    }
+  ],
+  "robustness": [
+    {
+      "season": "Kharif 1",
+      "mean_win": 0.948438,
+      "agree": 0.953125
+    },
+    {
+      "season": "Kharif 2",
+      "mean_win": 1.0,
+      "agree": 1.0
+    },
+    {
+      "season": "Rabi",
+      "mean_win": 0.901562,
+      "agree": 0.90625
+    }
+  ],
+  "robust_overall": 0.953125,
+  "top_counts": [
+    {
+      "season": "Kharif 1",
+      "crop": "aus",
+      "districts": 12,
+      "profit": 20864.43996,
+      "bcr": 1.407668
+    },
+    {
+      "season": "Kharif 1",
+      "crop": "jute",
+      "districts": 52,
+      "profit": 43504.864909,
+      "bcr": 1.523928
+    },
+    {
+      "season": "Kharif 2",
+      "crop": "aman",
+      "districts": 64,
+      "profit": 15999.362541,
+      "bcr": 1.281461
+    },
+    {
+      "season": "Rabi",
+      "crop": "beans",
+      "districts": 1,
+      "profit": 261886.751302,
+      "bcr": 2.807849
+    },
+    {
+      "season": "Rabi",
+      "crop": "cabbage",
+      "districts": 11,
+      "profit": 453048.304675,
+      "bcr": 2.320679
+    },
+    {
+      "season": "Rabi",
+      "crop": "cauliflower",
+      "districts": 3,
+      "profit": 488238.514996,
+      "bcr": 3.124346
+    },
+    {
+      "season": "Rabi",
+      "crop": "garlic",
+      "districts": 6,
+      "profit": 392416.31011,
+      "bcr": 2.256279
+    },
+    {
+      "season": "Rabi",
+      "crop": "onion",
+      "districts": 10,
+      "profit": 623811.731712,
+      "bcr": 3.339835
+    },
+    {
+      "season": "Rabi",
+      "crop": "potato",
+      "districts": 10,
+      "profit": 281502.580635,
+      "bcr": 2.107881
+    },
+    {
+      "season": "Rabi",
+      "crop": "radish",
+      "districts": 4,
+      "profit": 355966.150082,
+      "bcr": 2.466281
+    },
+    {
+      "season": "Rabi",
+      "crop": "tomato",
+      "districts": 19,
+      "profit": 491833.895785,
+      "bcr": 2.601074
+    }
+  ],
+  "recommended": [
+    {
+      "district": "Bagerhat",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 42110.058692,
+      "benefit_cost_ratio": 1.50713,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bandarban",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 34184.833878,
+      "benefit_cost_ratio": 1.411687,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Barguna",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 20375.161347,
+      "benefit_cost_ratio": 1.398108,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Barishal",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 18671.348938,
+      "benefit_cost_ratio": 1.224858,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bhola",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 14662.034036,
+      "benefit_cost_ratio": 1.28648,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bogura",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 50616.093331,
+      "benefit_cost_ratio": 1.609568,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Brahmanbaria",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 46233.90381,
+      "benefit_cost_ratio": 1.556793,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chandpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 31199.376577,
+      "benefit_cost_ratio": 1.375733,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chapai Nawabganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 46334.706685,
+      "benefit_cost_ratio": 1.558007,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chattogram",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 41984.182968,
+      "benefit_cost_ratio": 1.505614,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chuadanga",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 63330.542428,
+      "benefit_cost_ratio": 1.762688,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Cox's Bazar",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 42245.9864,
+      "benefit_cost_ratio": 1.508767,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Cumilla",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 37531.342476,
+      "benefit_cost_ratio": 1.451989,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Dhaka",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 36235.912043,
+      "benefit_cost_ratio": 1.436388,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Dinajpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 45482.856663,
+      "benefit_cost_ratio": 1.547749,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Faridpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 39985.359391,
+      "benefit_cost_ratio": 1.481542,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Feni",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 22832.244035,
+      "benefit_cost_ratio": 1.446117,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gaibandha",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 45461.691008,
+      "benefit_cost_ratio": 1.547494,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gazipur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 26714.539604,
+      "benefit_cost_ratio": 1.321722,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gopalganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 46609.692679,
+      "benefit_cost_ratio": 1.561319,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Habiganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 37265.946677,
+      "benefit_cost_ratio": 1.448793,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jamalpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 33842.545422,
+      "benefit_cost_ratio": 1.407565,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jashore",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 59079.777521,
+      "benefit_cost_ratio": 1.711496,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jhalokati",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 21311.418842,
+      "benefit_cost_ratio": 1.416401,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jhenaidah",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 54525.657574,
+      "benefit_cost_ratio": 1.656651,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Joypurhat",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 54873.042171,
+      "benefit_cost_ratio": 1.660834,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Khagrachhari",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 34880.262965,
+      "benefit_cost_ratio": 1.420062,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Khulna",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 41407.569721,
+      "benefit_cost_ratio": 1.49867,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kishoreganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 39105.55533,
+      "benefit_cost_ratio": 1.470947,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kurigram",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 48239.686093,
+      "benefit_cost_ratio": 1.580949,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kushtia",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 54807.83944,
+      "benefit_cost_ratio": 1.660049,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Lakshmipur",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 18058.513112,
+      "benefit_cost_ratio": 1.352843,
+      "recommended_win_rate": 0.2,
+      "robust_crop": "jute",
+      "robust_win_rate": 0.8
+    },
+    {
+      "district": "Lalmonirhat",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 50457.078092,
+      "benefit_cost_ratio": 1.607653,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Madaripur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 42092.461663,
+      "benefit_cost_ratio": 1.506918,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Magura",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 46024.502542,
+      "benefit_cost_ratio": 1.554272,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Manikganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 31678.332191,
+      "benefit_cost_ratio": 1.381501,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Meherpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 66634.150256,
+      "benefit_cost_ratio": 1.802473,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Moulvibazar",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 44019.087579,
+      "benefit_cost_ratio": 1.530121,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Munshiganj",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 18686.016594,
+      "benefit_cost_ratio": 1.365104,
+      "recommended_win_rate": 0.1,
+      "robust_crop": "jute",
+      "robust_win_rate": 0.9
+    },
+    {
+      "district": "Mymensingh",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 27415.646769,
+      "benefit_cost_ratio": 1.535671,
+      "recommended_win_rate": 0.5,
+      "robust_crop": "aus",
+      "robust_win_rate": 0.5
+    },
+    {
+      "district": "Naogaon",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 58191.271911,
+      "benefit_cost_ratio": 1.700796,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narail",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 44686.502507,
+      "benefit_cost_ratio": 1.538158,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narayanganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 30208.135413,
+      "benefit_cost_ratio": 1.363796,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narsingdi",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 38192.223317,
+      "benefit_cost_ratio": 1.459948,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Natore",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 49820.986252,
+      "benefit_cost_ratio": 1.599993,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Netrokona",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 29143.840433,
+      "benefit_cost_ratio": 1.350978,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Nilphamari",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 45949.734126,
+      "benefit_cost_ratio": 1.553371,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Noakhali",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 17199.545447,
+      "benefit_cost_ratio": 1.33606,
+      "recommended_win_rate": 0.1,
+      "robust_crop": "jute",
+      "robust_win_rate": 0.9
+    },
+    {
+      "district": "Pabna",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 50555.721293,
+      "benefit_cost_ratio": 1.608841,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Panchagarh",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 44394.689529,
+      "benefit_cost_ratio": 1.534644,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Patuakhali",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 15990.848151,
+      "benefit_cost_ratio": 1.312443,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Pirojpur",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 16412.949173,
+      "benefit_cost_ratio": 1.320691,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rajbari",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 42162.07853,
+      "benefit_cost_ratio": 1.507757,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rajshahi",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 62817.095828,
+      "benefit_cost_ratio": 1.756504,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rangamati",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 36036.118518,
+      "benefit_cost_ratio": 1.433982,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rangpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 58485.423745,
+      "benefit_cost_ratio": 1.704338,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Satkhira",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 47892.324107,
+      "benefit_cost_ratio": 1.576766,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Shariatpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 35178.251292,
+      "benefit_cost_ratio": 1.423651,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sherpur",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 37601.587691,
+      "benefit_cost_ratio": 1.452835,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sirajganj",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 35708.770481,
+      "benefit_cost_ratio": 1.43004,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sunamganj",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 27589.506096,
+      "benefit_cost_ratio": 1.539068,
+      "recommended_win_rate": 0.8,
+      "robust_crop": "aus",
+      "robust_win_rate": 0.8
+    },
+    {
+      "district": "Sylhet",
+      "season": "Kharif 1",
+      "crop": "aus",
+      "profit_tk_ha": 29839.395923,
+      "benefit_cost_ratio": 1.583028,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aus",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Tangail",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 34322.76297,
+      "benefit_cost_ratio": 1.413348,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Thakurgaon",
+      "season": "Kharif 1",
+      "crop": "jute",
+      "profit_tk_ha": 47039.534496,
+      "benefit_cost_ratio": 1.566496,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "jute",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bagerhat",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 7296.541148,
+      "benefit_cost_ratio": 1.128361,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bandarban",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 21992.420585,
+      "benefit_cost_ratio": 1.386891,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Barguna",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 1331.010034,
+      "benefit_cost_ratio": 1.023415,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Barishal",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 3196.759776,
+      "benefit_cost_ratio": 1.056237,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bhola",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 13611.720326,
+      "benefit_cost_ratio": 1.239457,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bogura",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 22865.793463,
+      "benefit_cost_ratio": 1.402255,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Brahmanbaria",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 15216.253748,
+      "benefit_cost_ratio": 1.267684,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chandpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 2515.876811,
+      "benefit_cost_ratio": 1.044259,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chapai Nawabganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 25432.00097,
+      "benefit_cost_ratio": 1.4474,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chattogram",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 23614.23399,
+      "benefit_cost_ratio": 1.415422,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chuadanga",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 26718.298321,
+      "benefit_cost_ratio": 1.470028,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Cox's Bazar",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 28091.822192,
+      "benefit_cost_ratio": 1.494192,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Cumilla",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 15992.333133,
+      "benefit_cost_ratio": 1.281337,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Dhaka",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 1078.048095,
+      "benefit_cost_ratio": 1.018965,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Dinajpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 24481.998994,
+      "benefit_cost_ratio": 1.430687,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Faridpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 14194.88337,
+      "benefit_cost_ratio": 1.249716,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Feni",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 26186.619775,
+      "benefit_cost_ratio": 1.460675,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gaibandha",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 20078.307585,
+      "benefit_cost_ratio": 1.353218,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gazipur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 20312.553225,
+      "benefit_cost_ratio": 1.357339,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gopalganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -4113.841814,
+      "benefit_cost_ratio": 0.927629,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Habiganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 19918.546122,
+      "benefit_cost_ratio": 1.350407,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jamalpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 15951.994938,
+      "benefit_cost_ratio": 1.280628,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jashore",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 26943.979812,
+      "benefit_cost_ratio": 1.473999,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jhalokati",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -547.337368,
+      "benefit_cost_ratio": 0.990371,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jhenaidah",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 29716.741147,
+      "benefit_cost_ratio": 1.522777,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Joypurhat",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 25958.748714,
+      "benefit_cost_ratio": 1.456666,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Khagrachhari",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 25801.413384,
+      "benefit_cost_ratio": 1.453899,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Khulna",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 16239.770609,
+      "benefit_cost_ratio": 1.28569,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kishoreganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 21086.795975,
+      "benefit_cost_ratio": 1.370959,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kurigram",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 19058.235203,
+      "benefit_cost_ratio": 1.335273,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kushtia",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 27425.442736,
+      "benefit_cost_ratio": 1.482469,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Lakshmipur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 13517.543632,
+      "benefit_cost_ratio": 1.237801,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Lalmonirhat",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 25734.714697,
+      "benefit_cost_ratio": 1.452725,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Madaripur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -2676.278803,
+      "benefit_cost_ratio": 0.952919,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Magura",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 22300.297359,
+      "benefit_cost_ratio": 1.392307,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Manikganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -12275.69011,
+      "benefit_cost_ratio": 0.784046,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Meherpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 29723.471674,
+      "benefit_cost_ratio": 1.522895,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Moulvibazar",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 27390.673466,
+      "benefit_cost_ratio": 1.481857,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Munshiganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -19922.855375,
+      "benefit_cost_ratio": 0.649517,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Mymensingh",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 17754.172151,
+      "benefit_cost_ratio": 1.312332,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Naogaon",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 28822.563577,
+      "benefit_cost_ratio": 1.507047,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narail",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 13790.278517,
+      "benefit_cost_ratio": 1.242599,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narayanganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -10157.312097,
+      "benefit_cost_ratio": 0.821313,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narsingdi",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 17909.737496,
+      "benefit_cost_ratio": 1.315068,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Natore",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 20919.545602,
+      "benefit_cost_ratio": 1.368017,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Netrokona",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 18650.592017,
+      "benefit_cost_ratio": 1.328101,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Nilphamari",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 25629.663585,
+      "benefit_cost_ratio": 1.450877,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Noakhali",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 10364.143487,
+      "benefit_cost_ratio": 1.182326,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Pabna",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 13290.054791,
+      "benefit_cost_ratio": 1.233799,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Panchagarh",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 25134.202434,
+      "benefit_cost_ratio": 1.442161,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Patuakhali",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -332.629213,
+      "benefit_cost_ratio": 0.994148,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Pirojpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -3741.320256,
+      "benefit_cost_ratio": 0.934183,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rajbari",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 18162.710774,
+      "benefit_cost_ratio": 1.319519,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rajshahi",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 30206.760187,
+      "benefit_cost_ratio": 1.531398,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rangamati",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 22675.570384,
+      "benefit_cost_ratio": 1.398909,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rangpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 26728.040906,
+      "benefit_cost_ratio": 1.4702,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Satkhira",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 28289.622394,
+      "benefit_cost_ratio": 1.497671,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Shariatpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": -8688.715056,
+      "benefit_cost_ratio": 0.847148,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sherpur",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 14974.553682,
+      "benefit_cost_ratio": 1.263432,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sirajganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 17424.401979,
+      "benefit_cost_ratio": 1.30653,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sunamganj",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 19776.131409,
+      "benefit_cost_ratio": 1.347902,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sylhet",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 17369.44304,
+      "benefit_cost_ratio": 1.305563,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Tangail",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 9305.224839,
+      "benefit_cost_ratio": 1.163698,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Thakurgaon",
+      "season": "Kharif 2",
+      "crop": "aman",
+      "profit_tk_ha": 28261.924483,
+      "benefit_cost_ratio": 1.497184,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "aman",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bagerhat",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 314866.259081,
+      "benefit_cost_ratio": 1.917865,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bandarban",
+      "season": "Rabi",
+      "crop": "garlic",
+      "profit_tk_ha": 157233.454775,
+      "benefit_cost_ratio": 1.503366,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Barguna",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 262016.327697,
+      "benefit_cost_ratio": 2.031191,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Barishal",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 280526.10133,
+      "benefit_cost_ratio": 2.104038,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bhola",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 300438.149219,
+      "benefit_cost_ratio": 2.182404,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Bogura",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 381352.491419,
+      "benefit_cost_ratio": 2.111679,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Brahmanbaria",
+      "season": "Rabi",
+      "crop": "radish",
+      "profit_tk_ha": 343980.519983,
+      "benefit_cost_ratio": 2.41691,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "radish",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chandpur",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 286836.641446,
+      "benefit_cost_ratio": 2.128874,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chapai Nawabganj",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 488760.716904,
+      "benefit_cost_ratio": 2.833277,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "onion",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chattogram",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 361552.790578,
+      "benefit_cost_ratio": 2.176968,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Chuadanga",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 669015.403784,
+      "benefit_cost_ratio": 3.509388,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "onion",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Cox's Bazar",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 294760.87509,
+      "benefit_cost_ratio": 1.959539,
+      "recommended_win_rate": 0.7,
+      "robust_crop": "tomato",
+      "robust_win_rate": 0.7
+    },
+    {
+      "district": "Cumilla",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 485515.498647,
+      "benefit_cost_ratio": 2.580506,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Dhaka",
+      "season": "Rabi",
+      "crop": "radish",
+      "profit_tk_ha": 447118.688371,
+      "benefit_cost_ratio": 2.841753,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "radish",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Dinajpur",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 901609.38472,
+      "benefit_cost_ratio": 3.935022,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Faridpur",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 473642.295234,
+      "benefit_cost_ratio": 2.541855,
+      "recommended_win_rate": 0.1,
+      "robust_crop": "onion",
+      "robust_win_rate": 0.9
+    },
+    {
+      "district": "Feni",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 325208.377141,
+      "benefit_cost_ratio": 1.948013,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gaibandha",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 279789.404384,
+      "benefit_cost_ratio": 1.815613,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Gazipur",
+      "season": "Rabi",
+      "crop": "cauliflower",
+      "profit_tk_ha": 330632.782498,
+      "benefit_cost_ratio": 2.438597,
+      "recommended_win_rate": 0.5,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 0.5
+    },
+    {
+      "district": "Gopalganj",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 496467.432051,
+      "benefit_cost_ratio": 2.616158,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Habiganj",
+      "season": "Rabi",
+      "crop": "radish",
+      "profit_tk_ha": 479050.563757,
+      "benefit_cost_ratio": 2.973285,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "radish",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jamalpur",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 289789.506782,
+      "benefit_cost_ratio": 1.844764,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jashore",
+      "season": "Rabi",
+      "crop": "garlic",
+      "profit_tk_ha": 458610.038691,
+      "benefit_cost_ratio": 2.468191,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jhalokati",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 195203.176992,
+      "benefit_cost_ratio": 1.768241,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Jhenaidah",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 454650.789213,
+      "benefit_cost_ratio": 2.705335,
+      "recommended_win_rate": 0.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Joypurhat",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 405192.949889,
+      "benefit_cost_ratio": 2.31903,
+      "recommended_win_rate": 0.7,
+      "robust_crop": "tomato",
+      "robust_win_rate": 0.7
+    },
+    {
+      "district": "Khagrachhari",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 114391.585525,
+      "benefit_cost_ratio": 1.372381,
+      "recommended_win_rate": 0.4,
+      "robust_crop": "radish",
+      "robust_win_rate": 0.6
+    },
+    {
+      "district": "Khulna",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 393468.28459,
+      "benefit_cost_ratio": 2.146997,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kishoreganj",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 478102.09024,
+      "benefit_cost_ratio": 2.793298,
+      "recommended_win_rate": 0.8,
+      "robust_crop": "onion",
+      "robust_win_rate": 0.8
+    },
+    {
+      "district": "Kurigram",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 446817.061115,
+      "benefit_cost_ratio": 2.302514,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Kushtia",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 577639.44448,
+      "benefit_cost_ratio": 3.166649,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "onion",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Lakshmipur",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 206537.901035,
+      "benefit_cost_ratio": 1.672346,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Lalmonirhat",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 862157.518295,
+      "benefit_cost_ratio": 3.513271,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Madaripur",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 495863.783535,
+      "benefit_cost_ratio": 2.859919,
+      "recommended_win_rate": 0.8,
+      "robust_crop": "onion",
+      "robust_win_rate": 0.8
+    },
+    {
+      "district": "Magura",
+      "season": "Rabi",
+      "crop": "garlic",
+      "profit_tk_ha": 519081.472677,
+      "benefit_cost_ratio": 2.661784,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Manikganj",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 316365.059197,
+      "benefit_cost_ratio": 2.029868,
+      "recommended_win_rate": 0.2,
+      "robust_crop": "beans",
+      "robust_win_rate": 0.7
+    },
+    {
+      "district": "Meherpur",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 1411556.058479,
+      "benefit_cost_ratio": 6.29456,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "onion",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Moulvibazar",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 443745.765843,
+      "benefit_cost_ratio": 2.444532,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Munshiganj",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 508512.744199,
+      "benefit_cost_ratio": 3.001302,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Mymensingh",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 765131.561681,
+      "benefit_cost_ratio": 3.490744,
+      "recommended_win_rate": 0.3,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 0.7
+    },
+    {
+      "district": "Naogaon",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 465993.29844,
+      "benefit_cost_ratio": 2.358415,
+      "recommended_win_rate": 0.6,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 0.6
+    },
+    {
+      "district": "Narail",
+      "season": "Rabi",
+      "crop": "garlic",
+      "profit_tk_ha": 354185.044928,
+      "benefit_cost_ratio": 2.133886,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narayanganj",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 418086.659364,
+      "benefit_cost_ratio": 2.645421,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Narsingdi",
+      "season": "Rabi",
+      "crop": "beans",
+      "profit_tk_ha": 261886.751302,
+      "benefit_cost_ratio": 2.807849,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "beans",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Natore",
+      "season": "Rabi",
+      "crop": "garlic",
+      "profit_tk_ha": 494743.880734,
+      "benefit_cost_ratio": 2.58387,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Netrokona",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 391606.248504,
+      "benefit_cost_ratio": 2.274801,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Nilphamari",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 576858.19979,
+      "benefit_cost_ratio": 2.681596,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Noakhali",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 170468.341962,
+      "benefit_cost_ratio": 1.670895,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Pabna",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 514137.187399,
+      "benefit_cost_ratio": 2.92846,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "onion",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Panchagarh",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 515923.624302,
+      "benefit_cost_ratio": 2.679494,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Patuakhali",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 220685.536896,
+      "benefit_cost_ratio": 1.86853,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Pirojpur",
+      "season": "Rabi",
+      "crop": "potato",
+      "profit_tk_ha": 172252.127239,
+      "benefit_cost_ratio": 1.677915,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "potato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rajbari",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 405545.609569,
+      "benefit_cost_ratio": 2.521148,
+      "recommended_win_rate": 0.6,
+      "robust_crop": "onion",
+      "robust_win_rate": 0.6
+    },
+    {
+      "district": "Rajshahi",
+      "season": "Rabi",
+      "crop": "onion",
+      "profit_tk_ha": 742846.233511,
+      "benefit_cost_ratio": 3.786318,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "onion",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rangamati",
+      "season": "Rabi",
+      "crop": "radish",
+      "profit_tk_ha": 153714.828218,
+      "benefit_cost_ratio": 1.633176,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "radish",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Rangpur",
+      "season": "Rabi",
+      "crop": "cauliflower",
+      "profit_tk_ha": 748631.783206,
+      "benefit_cost_ratio": 4.257328,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cauliflower",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Satkhira",
+      "season": "Rabi",
+      "crop": "garlic",
+      "profit_tk_ha": 370643.968854,
+      "benefit_cost_ratio": 2.186577,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "garlic",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Shariatpur",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 544808.484807,
+      "benefit_cost_ratio": 2.773523,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sherpur",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 745507.258077,
+      "benefit_cost_ratio": 3.42686,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sirajganj",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 503232.305223,
+      "benefit_cost_ratio": 2.638179,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sunamganj",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 797308.806939,
+      "benefit_cost_ratio": 3.595491,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Sylhet",
+      "season": "Rabi",
+      "crop": "cauliflower",
+      "profit_tk_ha": 385450.979283,
+      "benefit_cost_ratio": 2.677113,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cauliflower",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Tangail",
+      "season": "Rabi",
+      "crop": "cabbage",
+      "profit_tk_ha": 647230.950386,
+      "benefit_cost_ratio": 2.88674,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "cabbage",
+      "robust_win_rate": 1.0
+    },
+    {
+      "district": "Thakurgaon",
+      "season": "Rabi",
+      "crop": "tomato",
+      "profit_tk_ha": 581544.192569,
+      "benefit_cost_ratio": 2.893109,
+      "recommended_win_rate": 1.0,
+      "robust_crop": "tomato",
+      "robust_win_rate": 1.0
+    }
+  ],
+  "agreement_with_2026": 0.84375,
+  "mean_regret_groups": {
+    "naive": 40849.4459601399,
+    "current_fixed": 70527.31082291622,
+    "current": 45926.063007915036,
+    "v2": 44871.030314632975,
+    "v2w": 42678.96514989201
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "audit": {
+    "raw_rows": 11968,
+    "clean_rows": 11547,
+    "removed": 421,
+    "removed_pct": 3.5177139037433154,
+    "field_raw": 6336,
+    "field_clean": 5980,
+    "veg_raw": 5632,
+    "veg_clean": 5567,
+    "duplicates": 0,
+    "missing_values": 19265,
+    "nonpositive": 289,
+    "weather_missing": 0,
+    "eval_rows": 10721,
+    "grid_coverage": 0.9648228609625669,
+    "median_cv": 38.8793415065023,
+    "districts": 64,
+    "crops": 13,
+    "year0": 2004,
+    "year1": 2025
+  },
+  "crop_stats": [
+    {
+      "crop": "aus",
+      "season": "Kharif 1",
+      "n": 1170,
+      "districts": 64,
+      "year0": 2006,
+      "year1": 2024,
+      "years": 19,
+      "grid_coverage": 0.962171,
+      "mean": 2.142959,
+      "median": 2.180015,
+      "cv": 27.000969,
+      "min": 0.692521,
+      "max": 3.369232,
+      "trend": 0.073313,
+      "trend_r2": 0.958207,
+      "trend_pct_decade": 34.211082
+    },
+    {
+      "crop": "aman",
+      "season": "Kharif 2",
+      "n": 1202,
+      "districts": 64,
+      "year0": 2006,
+      "year1": 2024,
+      "years": 19,
+      "grid_coverage": 0.988487,
+      "mean": 2.339765,
+      "median": 2.421271,
+      "cv": 22.197605,
+      "min": 0.891027,
+      "max": 3.409116,
+      "trend": 0.047441,
+      "trend_r2": 0.947927,
+      "trend_pct_decade": 20.276171
+    },
+    {
+      "crop": "boro",
+      "season": "Rabi",
+      "n": 1202,
+      "districts": 64,
+      "year0": 2007,
+      "year1": 2025,
+      "years": 19,
+      "grid_coverage": 0.988487,
+      "mean": 3.946433,
+      "median": 3.999475,
+      "cv": 11.341875,
+      "min": 2.246076,
+      "max": 5.01392,
+      "trend": 0.028851,
+      "trend_r2": 0.809781,
+      "trend_pct_decade": 7.310688
+    },
+    {
+      "crop": "jute",
+      "season": "Kharif 1",
+      "n": 1078,
+      "districts": 58,
+      "year0": 2004,
+      "year1": 2024,
+      "years": 21,
+      "grid_coverage": 0.802083,
+      "mean": 1.973853,
+      "median": 1.974841,
+      "cv": 17.801188,
+      "min": 0.848847,
+      "max": 2.76215,
+      "trend": 0.026516,
+      "trend_r2": 0.801532,
+      "trend_pct_decade": 13.433829
+    },
+    {
+      "crop": "potato",
+      "season": "Rabi",
+      "n": 1328,
+      "districts": 64,
+      "year0": 2005,
+      "year1": 2025,
+      "years": 21,
+      "grid_coverage": 0.988095,
+      "mean": 16.528974,
+      "median": 16.267899,
+      "cv": 30.586863,
+      "min": 6.456024,
+      "max": 32.51662,
+      "trend": 0.42301,
+      "trend_r2": 0.9337,
+      "trend_pct_decade": 25.592003
+    },
+    {
+      "crop": "onion",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 7.507257,
+      "median": 6.862825,
+      "cv": 54.417665,
+      "min": 1.482632,
+      "max": 28.669837,
+      "trend": 0.165059,
+      "trend_r2": 0.745447,
+      "trend_pct_decade": 21.986598
+    },
+    {
+      "crop": "garlic",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 4.868266,
+      "median": 4.731818,
+      "cv": 38.879342,
+      "min": 1.454592,
+      "max": 10.479042,
+      "trend": 0.106895,
+      "trend_r2": 0.745391,
+      "trend_pct_decade": 21.957455
+    },
+    {
+      "crop": "tomato",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 12.008685,
+      "median": 10.643684,
+      "cv": 48.018402,
+      "min": 2.393466,
+      "max": 29.708248,
+      "trend": 0.537262,
+      "trend_r2": 0.911982,
+      "trend_pct_decade": 44.739491
+    },
+    {
+      "crop": "cabbage",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 15.067682,
+      "median": 14.131644,
+      "cv": 41.814064,
+      "min": 4.576026,
+      "max": 42.864932,
+      "trend": 0.413987,
+      "trend_r2": 0.754276,
+      "trend_pct_decade": 27.475194
+    },
+    {
+      "crop": "cauliflower",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 12.635173,
+      "median": 11.805298,
+      "cv": 44.205308,
+      "min": 2.965265,
+      "max": 34.836967,
+      "trend": 0.470209,
+      "trend_r2": 0.91312,
+      "trend_pct_decade": 37.214287
+    },
+    {
+      "crop": "radish",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 10.890649,
+      "median": 10.323455,
+      "cv": 32.385872,
+      "min": 3.800769,
+      "max": 26.033221,
+      "trend": 0.205345,
+      "trend_r2": 0.821283,
+      "trend_pct_decade": 18.855158
+    },
+    {
+      "crop": "beans",
+      "season": "Rabi",
+      "n": 696,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.988636,
+      "mean": 6.419442,
+      "median": 5.970698,
+      "cv": 40.468697,
+      "min": 1.47497,
+      "max": 20.190116,
+      "trend": 0.228726,
+      "trend_r2": 0.912394,
+      "trend_pct_decade": 35.630123
+    },
+    {
+      "crop": "laushak",
+      "season": "Rabi",
+      "n": 695,
+      "districts": 64,
+      "year0": 2014,
+      "year1": 2024,
+      "years": 11,
+      "grid_coverage": 0.987216,
+      "mean": 4.369949,
+      "median": 3.938669,
+      "cv": 49.816557,
+      "min": 0.494211,
+      "max": 12.35527,
+      "trend": 0.081941,
+      "trend_r2": 0.93372,
+      "trend_pct_decade": 18.751093
+    }
+  ],
+  "overall": [
+    {
+      "model": "Naive district-crop mean",
+      "n": 5793,
+      "RMSE": 3.249767,
+      "MAE": 1.684274,
+      "R2": 0.756754,
+      "MAPE": 17.90501,
+      "Bias": 1.1336
+    },
+    {
+      "model": "LightGBM, weather + year",
+      "n": 5793,
+      "RMSE": 3.156907,
+      "MAE": 1.856024,
+      "R2": 0.770456,
+      "MAPE": 22.053798,
+      "Bias": 0.455721
+    },
+    {
+      "model": "LightGBM, year only",
+      "n": 5793,
+      "RMSE": 3.12504,
+      "MAE": 1.743836,
+      "R2": 0.775067,
+      "MAPE": 19.331045,
+      "Bias": 0.838818
+    },
+    {
+      "model": "Ridge, weather + year",
+      "n": 5793,
+      "RMSE": 3.607622,
+      "MAE": 2.406431,
+      "R2": 0.700233,
+      "MAPE": 34.871152,
+      "Bias": 0.206512
+    },
+    {
+      "model": "Ridge, weather + year + lags",
+      "n": 5793,
+      "RMSE": 1.950728,
+      "MAE": 0.986004,
+      "R2": 0.912353,
+      "MAPE": 12.897752,
+      "Bias": -0.08346
+    }
+  ],
+  "by_crop": [
+    {
+      "crop": "aman",
+      "n": 440,
+      "RMSE": 0.405019,
+      "MAE": 0.337088,
+      "R2": 0.315887,
+      "MAPE": 13.36799,
+      "Bias": 0.243721
+    },
+    {
+      "crop": "aus",
+      "n": 442,
+      "RMSE": 0.542337,
+      "MAE": 0.473617,
+      "R2": -0.484498,
+      "MAPE": 18.256648,
+      "Bias": 0.41083
+    },
+    {
+      "crop": "beans",
+      "n": 443,
+      "RMSE": 2.04602,
+      "MAE": 1.342956,
+      "R2": 0.422166,
+      "MAPE": 20.856297,
+      "Bias": 0.362999
+    },
+    {
+      "crop": "boro",
+      "n": 505,
+      "RMSE": 0.48652,
+      "MAE": 0.37334,
+      "R2": -0.451852,
+      "MAPE": 9.010084,
+      "Bias": 0.097788
+    },
+    {
+      "crop": "cabbage",
+      "n": 441,
+      "RMSE": 5.509507,
+      "MAE": 4.106906,
+      "R2": 0.265361,
+      "MAPE": 30.826938,
+      "Bias": -0.545386
+    },
+    {
+      "crop": "cauliflower",
+      "n": 446,
+      "RMSE": 4.6909,
+      "MAE": 3.440283,
+      "R2": 0.34376,
+      "MAPE": 30.212257,
+      "Bias": -0.040475
+    },
+    {
+      "crop": "garlic",
+      "n": 446,
+      "RMSE": 1.257576,
+      "MAE": 0.960515,
+      "R2": 0.565636,
+      "MAPE": 24.325184,
+      "Bias": -0.109234
+    },
+    {
+      "crop": "jute",
+      "n": 349,
+      "RMSE": 0.299574,
+      "MAE": 0.239952,
+      "R2": 0.155726,
+      "MAPE": 11.862349,
+      "Bias": 0.09873
+    },
+    {
+      "crop": "laushak",
+      "n": 444,
+      "RMSE": 1.601212,
+      "MAE": 1.180527,
+      "R2": 0.461195,
+      "MAPE": 32.974973,
+      "Bias": 0.00686
+    },
+    {
+      "crop": "onion",
+      "n": 442,
+      "RMSE": 3.347657,
+      "MAE": 2.04254,
+      "R2": 0.385353,
+      "MAPE": 25.392727,
+      "Bias": 1.043618
+    },
+    {
+      "crop": "potato",
+      "n": 509,
+      "RMSE": 4.060889,
+      "MAE": 3.097111,
+      "R2": 0.284237,
+      "MAPE": 15.438207,
+      "Bias": 2.619191
+    },
+    {
+      "crop": "radish",
+      "n": 440,
+      "RMSE": 3.081859,
+      "MAE": 2.203171,
+      "R2": 0.270959,
+      "MAPE": 19.598719,
+      "Bias": 0.531432
+    },
+    {
+      "crop": "tomato",
+      "n": 446,
+      "RMSE": 5.389626,
+      "MAE": 3.991925,
+      "R2": 0.169153,
+      "MAPE": 35.005764,
+      "Bias": 0.857586
+    }
+  ],
+  "by_season": [
+    {
+      "season": "Kharif 1",
+      "n": 791,
+      "RMSE": 0.451611,
+      "MAE": 0.370521,
+      "R2": -0.039688,
+      "MAPE": 15.435396,
+      "Bias": 0.273127
+    },
+    {
+      "season": "Kharif 2",
+      "n": 440,
+      "RMSE": 0.405019,
+      "MAE": 0.337088,
+      "R2": 0.315887,
+      "MAPE": 13.36799,
+      "Bias": 0.243721
+    },
+    {
+      "season": "Rabi",
+      "n": 4562,
+      "RMSE": 3.550225,
+      "MAE": 2.260094,
+      "R2": 0.704027,
+      "MAPE": 24.039092,
+      "Bias": 0.507828
+    }
+  ],
+  "by_year": [
+    {
+      "year": 2018,
+      "n": 812,
+      "RMSE": 2.280037,
+      "MAE": 1.356027,
+      "R2": 0.847155,
+      "MAPE": 21.111593,
+      "Bias": -0.153051
+    },
+    {
+      "year": 2019,
+      "n": 806,
+      "RMSE": 2.893868,
+      "MAE": 1.694706,
+      "R2": 0.777297,
+      "MAPE": 23.914761,
+      "Bias": -0.187026
+    },
+    {
+      "year": 2020,
+      "n": 806,
+      "RMSE": 3.023955,
+      "MAE": 1.798668,
+      "R2": 0.765869,
+      "MAPE": 23.699381,
+      "Bias": -0.085594
+    },
+    {
+      "year": 2021,
+      "n": 810,
+      "RMSE": 2.993894,
+      "MAE": 1.769,
+      "R2": 0.774795,
+      "MAPE": 20.777993,
+      "Bias": 0.526891
+    },
+    {
+      "year": 2022,
+      "n": 813,
+      "RMSE": 3.48624,
+      "MAE": 2.102219,
+      "R2": 0.73167,
+      "MAPE": 24.704957,
+      "Bias": 0.353127
+    },
+    {
+      "year": 2023,
+      "n": 813,
+      "RMSE": 3.627963,
+      "MAE": 2.094808,
+      "R2": 0.72947,
+      "MAPE": 20.475227,
+      "Bias": 1.373229
+    },
+    {
+      "year": 2024,
+      "n": 806,
+      "RMSE": 3.510485,
+      "MAE": 2.111926,
+      "R2": 0.749342,
+      "MAPE": 20.918446,
+      "Bias": 1.098677
+    },
+    {
+      "year": 2025,
+      "n": 127,
+      "RMSE": 3.56826,
+      "MAE": 2.267009,
+      "R2": 0.833033,
+      "MAPE": 14.300052,
+      "Bias": 2.111497
+    }
+  ],
+  "groupkfold": [
+    {
+      "model": "LightGBM, weather + year",
+      "n": 10721,
+      "RMSE": 3.225135,
+      "MAE": 1.915533,
+      "R2": 0.741586,
+      "MAPE": 25.724643,
+      "Bias": 0.449068
+    },
+    {
+      "model": "LightGBM, year only",
+      "n": 10721,
+      "RMSE": 3.358979,
+      "MAE": 2.013361,
+      "R2": 0.719692,
+      "MAPE": 27.797738,
+      "Bias": 0.19234
+    }
+  ],
+  "within10": 0.35560158812359743,
+  "within25": 0.7122389090281374,
+  "importance": [
+    {
+      "feature": "crop",
+      "gain": 0.672294
+    },
+    {
+      "feature": "tmean_mid",
+      "gain": 0.078585
+    },
+    {
+      "feature": "district",
+      "gain": 0.077873
+    },
+    {
+      "feature": "tmean_early",
+      "gain": 0.021977
+    },
+    {
+      "feature": "solar",
+      "gain": 0.020265
+    },
+    {
+      "feature": "year",
+      "gain": 0.01837
+    },
+    {
+      "feature": "tmin",
+      "gain": 0.017873
+    },
+    {
+      "feature": "tmean",
+      "gain": 0.01704
+    },
+    {
+      "feature": "rain_mid",
+      "gain": 0.013236
+    },
+    {
+      "feature": "tmax",
+      "gain": 0.013201
+    },
+    {
+      "feature": "rain_late",
+      "gain": 0.011531
+    },
+    {
+      "feature": "tmean_late",
+      "gain": 0.00896
+    },
+    {
+      "feature": "dtr",
+      "gain": 0.008582
+    },
+    {
+      "feature": "rain",
+      "gain": 0.008286
+    },
+    {
+      "feature": "rain_early",
+      "gain": 0.006018
+    }
+  ],
+  "top_features": [
+    "crop",
+    "tmean_mid",
+    "district",
+    "tmean_early",
+    "solar",
+    "year",
+    "tmin",
+    "tmean"
+  ]
+}

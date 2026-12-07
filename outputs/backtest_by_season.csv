@@ -1,0 +1,5 @@
+season,model,top1_hit,top3_hit,captured_yield,regret_tk_ha,n
+Kharif 1,LightGBM,0.887,1.0,0.953,1588.719,346
+Kharif 1,naive mean,0.879,1.0,0.967,1550.124,346
+Rabi,LightGBM,0.552,0.865,0.928,78852.476,511
+Rabi,naive mean,0.581,0.84,0.916,69810.3,511

@@ -1,0 +1,2548 @@
+{
+ "@context": {
+  "@language": "en",
+  "@vocab": "https://schema.org/",
+  "citeAs": "cr:citeAs",
+  "column": "cr:column",
+  "conformsTo": "dct:conformsTo",
+  "cr": "http://mlcommons.org/croissant/",
+  "rai": "http://mlcommons.org/croissant/RAI/",
+  "data": {
+   "@id": "cr:data",
+   "@type": "@json"
+  },
+  "dataType": {
+   "@id": "cr:dataType",
+   "@type": "@vocab"
+  },
+  "dct": "http://purl.org/dc/terms/",
+  "examples": {
+   "@id": "cr:examples",
+   "@type": "@json"
+  },
+  "extract": "cr:extract",
+  "field": "cr:field",
+  "fileProperty": "cr:fileProperty",
+  "fileObject": "cr:fileObject",
+  "fileSet": "cr:fileSet",
+  "format": "cr:format",
+  "includes": "cr:includes",
+  "isLiveDataset": "cr:isLiveDataset",
+  "jsonPath": "cr:jsonPath",
+  "key": "cr:key",
+  "md5": "cr:md5",
+  "parentField": "cr:parentField",
+  "path": "cr:path",
+  "recordSet": "cr:recordSet",
+  "references": "cr:references",
+  "regex": "cr:regex",
+  "repeated": "cr:repeated",
+  "replace": "cr:replace",
+  "sc": "https://schema.org/",
+  "separator": "cr:separator",
+  "source": "cr:source",
+  "subField": "cr:subField",
+  "transform": "cr:transform",
+  "samplingRate": "cr:samplingRate",
+  "equivalentProperty": "cr:equivalentProperty"
+ },
+ "@type": "sc:Dataset",
+ "name": "bangladesh_crop_climate",
+ "alternateName": "A Multi-Decadal Subnational Crop-Climate Dataset for Machine Learning-Based Yield Prediction in Bangladesh",
+ "description": "Area, production and yield of Aus, Aman and Boro rice, jute and potato for the 64 districts (2004-2006 to 2025) and 23 former districts (1983-2025) of Bangladesh, extracted from Bangladesh Bureau of Statistics publications with source edition, table and page for every value, paired with crop-season climate (CRU TS 4.10, CHIRPS v3.0, ERA5-Land) and MODIS vegetation indices.",
+ "conformsTo": "http://mlcommons.org/croissant/1.0",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "url": "https://doi.org/10.5281/zenodo.24686153",
+ "version": "1.0.0",
+ "datePublished": "2026",
+ "citeAs": "Ifty, R. A., Ifaz, N. S. & Shikder, S. H. A Multi-Decadal Subnational Crop-Climate Dataset for Machine Learning-Based Yield Prediction in Bangladesh. Zenodo (2026). https://doi.org/10.5281/zenodo.24686153",
+ "creator": [
+  {
+   "@type": "sc:Person",
+   "name": "Rashedul Arefin Ifty"
+  },
+  {
+   "@type": "sc:Person",
+   "name": "Nasif Shahriar Ifaz"
+  },
+  {
+   "@type": "sc:Person",
+   "name": "Sabrina Hoque Shikder"
+  }
+ ],
+ "keywords": [
+  "crop yield",
+  "Bangladesh",
+  "subnational statistics",
+  "climate",
+  "machine learning",
+  "rice"
+ ],
+ "distribution": [
+  {
+   "@type": "cr:FileObject",
+   "@id": "crops_district_file",
+   "name": "crops_district.csv",
+   "contentUrl": "data/crops_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "a0b6b982b1121621c3cf14c1ac57c595155f34eb33c329eade20a3a24895a45d"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "crops_former_district_file",
+   "name": "crops_former_district.csv",
+   "contentUrl": "data/crops_former_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "f1a70f8b359212f7d2bc67bee123e3ef2b92bc6bc17874a799310637b1966a28"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "cru_season_district_file",
+   "name": "cru_season_district.csv",
+   "contentUrl": "data/cru_season_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "583d0290213d543410eb1831e08dabcdbec46d5e7f57871e0bb104e59c1479d8"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "cru_season_former_district_file",
+   "name": "cru_season_former_district.csv",
+   "contentUrl": "data/cru_season_former_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "52bef81ca0a18c42493111bf3df2635d624ca8706ba95bcdc8e6c389a06e2989"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "cru_monthly_district_file",
+   "name": "cru_monthly_district.csv",
+   "contentUrl": "data/cru_monthly_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "8fd324be3887cbe8981d91d3ed7e829058badadb01d6f6fe51658dfcfb752d84"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "districts_file",
+   "name": "districts.csv",
+   "contentUrl": "metadata/districts.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "8a4b3e9ab0539239478597fbccf22d547dff0e668f5b159f1887f09f26532645"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "chirps_season_district_file",
+   "name": "chirps_season_district.csv",
+   "contentUrl": "data/chirps_season_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "6233ce209f5f116b8da679debb996494bc7794e1c76de54cfb9ffa8867d73534"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "chirps_monthly_district_file",
+   "name": "chirps_monthly_district.csv",
+   "contentUrl": "data/chirps_monthly_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "ae9921eb4af35a0a26137dad800f96ef1dd3d486344e49dcf18a91189bf58787"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "era5land_season_district_file",
+   "name": "era5land_season_district.csv",
+   "contentUrl": "data/era5land_season_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "c08cfcdfcb62486510cfec3321b2397de658ca403f42be6bc0b9a48719210b78"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "era5land_monthly_district_file",
+   "name": "era5land_monthly_district.csv",
+   "contentUrl": "data/era5land_monthly_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "76cf3736adf30b5a8b9d411d7c1b89a46ed3881af994b63328ab2dc1de7eb62f"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "modis_season_district_file",
+   "name": "modis_season_district.csv",
+   "contentUrl": "data/modis_season_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "fb0ae1392ae0f16a4f1aae559f824690a92e6214fae2e041c9875380249d7e86"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "modis_vi_district_file",
+   "name": "modis_vi_district.csv",
+   "contentUrl": "data/modis_vi_district.csv",
+   "encodingFormat": "text/csv",
+   "sha256": "aa74800df61c75f143ef4f966f60e8d541c2b636fddf3bcc4aec4ae41ed58379"
+  }
+ ],
+ "recordSet": [
+  {
+   "@type": "cr:RecordSet",
+   "@id": "crops_district",
+   "name": "crops_district",
+   "description": "Area, production and yield by district (64), crop and harvest year",
+   "key": [
+    {
+     "@id": "crops_district/district"
+    },
+    {
+     "@id": "crops_district/crop"
+    },
+    {
+     "@id": "crops_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/region",
+     "name": "region",
+     "description": "Former district containing the district",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "region"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/fy_label",
+     "name": "fy_label",
+     "description": "BBS agricultural year (July-June), e.g. 2010-11",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "fy_label"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/area_acres",
+     "name": "area_acres",
+     "description": "Area as printed by BBS (1 acre = 0.404686 ha) (acres)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "area_acres"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/area_ha",
+     "name": "area_ha",
+     "description": "area_acres converted to hectares (x 0.40468564224) (ha)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "area_ha"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/production",
+     "name": "production",
+     "description": "Production as printed: rice as clean (husked) rice in metric tonnes; potato in metric tonnes; jute in bales of 180 kg (t or bales)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "production"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/production_unit",
+     "name": "production_unit",
+     "description": "t or bales",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "production_unit"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/yield",
+     "name": "yield",
+     "description": "production / area_acres (empty when area is 0) (t or bales per acre)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "yield"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/yield_per_ha",
+     "name": "yield_per_ha",
+     "description": "production / area_ha (empty when area is 0) (t or bales per ha)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "yield_per_ha"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/n_editions",
+     "name": "n_editions",
+     "description": "Number of BBS editions printing a valid value for the record: 1 or 2 for Yearbook years (each edition prints two agricultural years), 1 for values from the 45 Years book (editions)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "n_editions"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/area_revision_pct",
+     "name": "area_revision_pct",
+     "description": "Difference between the largest and smallest edition value as a percentage of the published value; 0 when the editions agree, empty when only one edition printed the record (values of every edition: metadata/yearbook_values_by_edition.csv) (%)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "area_revision_pct"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/production_revision_pct",
+     "name": "production_revision_pct",
+     "description": "Difference between the largest and smallest edition value as a percentage of the published value; 0 when the editions agree, empty when only one edition printed the record (values of every edition: metadata/yearbook_values_by_edition.csv) (%)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "production_revision_pct"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/source",
+     "name": "source",
+     "description": "BBS_45Y (45 Years book) or BBS_YB (Yearbook); former-district rows summed from districts list both",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "source"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/edition",
+     "name": "edition",
+     "description": "Publication edition the value was taken from (see metadata/sources.csv)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "edition"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/source_table",
+     "name": "source_table",
+     "description": "Table number (45 Years) or table used (Yearbook: total_table or sum_of_varieties)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "source_table"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/source_page",
+     "name": "source_page",
+     "description": "PDF page number of the value in the source file",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "source_page"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/flag",
+     "name": "flag",
+     "description": "label_corrected, total_reconstructed, production_unusable, source_duplicated, cell_recovered, sum_of_varieties, other_edition, from_45Y_book, not_readable_in_source, sum_of_districts (see README)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "flag"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/note",
+     "name": "note",
+     "description": "Reason for the flag",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "note"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_district/qc_outlier",
+     "name": "qc_outlier",
+     "description": "True when log area or production departs from the unit's own trend (3 years either side) by a robust z-score above 5 (units of at least 1,000 acres); values kept",
+     "dataType": "sc:Boolean",
+     "source": {
+      "fileObject": {
+       "@id": "crops_district_file"
+      },
+      "extract": {
+       "column": "qc_outlier"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "crops_former_district",
+   "name": "crops_former_district",
+   "description": "Area, production and yield by former district (23), crop and harvest year",
+   "key": [
+    {
+     "@id": "crops_former_district/former_district"
+    },
+    {
+     "@id": "crops_former_district/crop"
+    },
+    {
+     "@id": "crops_former_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/former_district",
+     "name": "former_district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "former_district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/fy_label",
+     "name": "fy_label",
+     "description": "BBS agricultural year (July-June), e.g. 2010-11",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "fy_label"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/area_acres",
+     "name": "area_acres",
+     "description": "Area as printed by BBS (1 acre = 0.404686 ha) (acres)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "area_acres"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/area_ha",
+     "name": "area_ha",
+     "description": "area_acres converted to hectares (x 0.40468564224) (ha)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "area_ha"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/production",
+     "name": "production",
+     "description": "Production as printed: rice as clean (husked) rice in metric tonnes; potato in metric tonnes; jute in bales of 180 kg (t or bales)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "production"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/production_unit",
+     "name": "production_unit",
+     "description": "t or bales",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "production_unit"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/yield",
+     "name": "yield",
+     "description": "production / area_acres (empty when area is 0) (t or bales per acre)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "yield"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/yield_per_ha",
+     "name": "yield_per_ha",
+     "description": "production / area_ha (empty when area is 0) (t or bales per ha)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "yield_per_ha"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/source",
+     "name": "source",
+     "description": "BBS_45Y (45 Years book) or BBS_YB (Yearbook); former-district rows summed from districts list both",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "source"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/edition",
+     "name": "edition",
+     "description": "Publication edition the value was taken from (see metadata/sources.csv)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "edition"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/source_table",
+     "name": "source_table",
+     "description": "Table number (45 Years) or table used (Yearbook: total_table or sum_of_varieties)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "source_table"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/source_page",
+     "name": "source_page",
+     "description": "PDF page number of the value in the source file",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "source_page"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/flag",
+     "name": "flag",
+     "description": "label_corrected, total_reconstructed, production_unusable, source_duplicated, cell_recovered, sum_of_varieties, other_edition, from_45Y_book, not_readable_in_source, sum_of_districts (see README)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "flag"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/note",
+     "name": "note",
+     "description": "Reason for the flag",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "note"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "crops_former_district/qc_outlier",
+     "name": "qc_outlier",
+     "description": "True when log area or production departs from the unit's own trend (3 years either side) by a robust z-score above 5 (units of at least 1,000 acres); values kept",
+     "dataType": "sc:Boolean",
+     "source": {
+      "fileObject": {
+       "@id": "crops_former_district_file"
+      },
+      "extract": {
+       "column": "qc_outlier"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "cru_season_district",
+   "name": "cru_season_district",
+   "description": "CRU TS 4.10 climate over the season of each district crop record",
+   "key": [
+    {
+     "@id": "cru_season_district/district"
+    },
+    {
+     "@id": "cru_season_district/crop"
+    },
+    {
+     "@id": "cru_season_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/season_start",
+     "name": "season_start",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "season_start"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/season_end",
+     "name": "season_end",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "season_end"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/tmax_mean_c",
+     "name": "tmax_mean_c",
+     "description": "CRU TS 4.10 mean daily maximum and minimum temperature, area-weighted over the unit (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "tmax_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/tmin_mean_c",
+     "name": "tmin_mean_c",
+     "description": "CRU TS 4.10 mean daily maximum and minimum temperature, area-weighted over the unit (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "tmin_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/vapour_pressure_hpa",
+     "name": "vapour_pressure_hpa",
+     "description": "CRU TS vapour pressure (hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "vapour_pressure_hpa"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/cloud_mean_okta",
+     "name": "cloud_mean_okta",
+     "description": "CRU TS cloud cover converted from percent (okta)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "cloud_mean_okta"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/wet_days",
+     "name": "wet_days",
+     "description": "CRU TS wet-day frequency (days)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "wet_days"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/cru_stations_tmx",
+     "name": "cru_stations_tmx",
+     "description": "Mean number of stations informing the CRU cells of the unit (stations)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_tmx"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/cru_stations_pre",
+     "name": "cru_stations_pre",
+     "description": "Mean number of stations informing the CRU cells of the unit (stations)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_pre"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_district/cru_zero_station_months",
+     "name": "cru_zero_station_months",
+     "description": "Season months in which no station informed temperature or precipitation (months)",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_district_file"
+      },
+      "extract": {
+       "column": "cru_zero_station_months"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "cru_season_former_district",
+   "name": "cru_season_former_district",
+   "description": "CRU TS 4.10 climate over the season of each former-district crop record",
+   "key": [
+    {
+     "@id": "cru_season_former_district/former_district"
+    },
+    {
+     "@id": "cru_season_former_district/crop"
+    },
+    {
+     "@id": "cru_season_former_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/former_district",
+     "name": "former_district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "former_district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/season_start",
+     "name": "season_start",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "season_start"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/season_end",
+     "name": "season_end",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "season_end"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/tmax_mean_c",
+     "name": "tmax_mean_c",
+     "description": "CRU TS 4.10 mean daily maximum and minimum temperature, area-weighted over the unit (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "tmax_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/tmin_mean_c",
+     "name": "tmin_mean_c",
+     "description": "CRU TS 4.10 mean daily maximum and minimum temperature, area-weighted over the unit (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "tmin_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/vapour_pressure_hpa",
+     "name": "vapour_pressure_hpa",
+     "description": "CRU TS vapour pressure (hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "vapour_pressure_hpa"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/cloud_mean_okta",
+     "name": "cloud_mean_okta",
+     "description": "CRU TS cloud cover converted from percent (okta)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "cloud_mean_okta"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/wet_days",
+     "name": "wet_days",
+     "description": "CRU TS wet-day frequency (days)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "wet_days"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/cru_stations_tmx",
+     "name": "cru_stations_tmx",
+     "description": "Mean number of stations informing the CRU cells of the unit (stations)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_tmx"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/cru_stations_pre",
+     "name": "cru_stations_pre",
+     "description": "Mean number of stations informing the CRU cells of the unit (stations)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_pre"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_season_former_district/cru_zero_station_months",
+     "name": "cru_zero_station_months",
+     "description": "Season months in which no station informed temperature or precipitation (months)",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "cru_season_former_district_file"
+      },
+      "extract": {
+       "column": "cru_zero_station_months"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "cru_monthly_district",
+   "name": "cru_monthly_district",
+   "description": "CRU TS 4.10 monthly climate by district, 1982-2025",
+   "key": [
+    {
+     "@id": "cru_monthly_district/district"
+    },
+    {
+     "@id": "cru_monthly_district/year"
+    },
+    {
+     "@id": "cru_monthly_district/month"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/month",
+     "name": "month",
+     "description": "month",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "month"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/tmax_mean_c",
+     "name": "tmax_mean_c",
+     "description": "CRU TS 4.10 mean daily maximum and minimum temperature, area-weighted over the unit (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "tmax_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cru_stations_tmx",
+     "name": "cru_stations_tmx",
+     "description": "Mean number of stations informing the CRU cells of the unit (stations)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_tmx"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/tmin_mean_c",
+     "name": "tmin_mean_c",
+     "description": "CRU TS 4.10 mean daily maximum and minimum temperature, area-weighted over the unit (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "tmin_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cru_stations_tmn",
+     "name": "cru_stations_tmn",
+     "description": "cru stations tmn",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_tmn"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cru_stations_pre",
+     "name": "cru_stations_pre",
+     "description": "Mean number of stations informing the CRU cells of the unit (stations)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_pre"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/vapour_pressure_hpa",
+     "name": "vapour_pressure_hpa",
+     "description": "CRU TS vapour pressure (hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "vapour_pressure_hpa"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cru_stations_vap",
+     "name": "cru_stations_vap",
+     "description": "cru stations vap",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_vap"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cloud_mean_okta",
+     "name": "cloud_mean_okta",
+     "description": "CRU TS cloud cover converted from percent (okta)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cloud_mean_okta"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cru_stations_cld",
+     "name": "cru_stations_cld",
+     "description": "cru stations cld",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_cld"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/wet_days",
+     "name": "wet_days",
+     "description": "CRU TS wet-day frequency (days)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "wet_days"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "cru_monthly_district/cru_stations_wet",
+     "name": "cru_stations_wet",
+     "description": "cru stations wet",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "cru_monthly_district_file"
+      },
+      "extract": {
+       "column": "cru_stations_wet"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "districts",
+   "name": "districts",
+   "description": "District codes: former district, division, OCHA P-codes, geoBoundaries ID",
+   "key": [
+    {
+     "@id": "districts/district"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "districts/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "districts/former_district",
+     "name": "former_district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "former_district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "districts/division",
+     "name": "division",
+     "description": "division",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "division"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "districts/ocha_adm2_pcode",
+     "name": "ocha_adm2_pcode",
+     "description": "OCHA common operational dataset P-codes of the district and division (COD-AB v03, 2023)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "ocha_adm2_pcode"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "districts/ocha_adm1_pcode",
+     "name": "ocha_adm1_pcode",
+     "description": "OCHA common operational dataset P-codes of the district and division (COD-AB v03, 2023)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "ocha_adm1_pcode"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "districts/ocha_adm2_name",
+     "name": "ocha_adm2_name",
+     "description": "ocha adm2 name",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "ocha_adm2_name"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "districts/geoboundaries_shape_id",
+     "name": "geoboundaries_shape_id",
+     "description": "geoboundaries shape id",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "districts_file"
+      },
+      "extract": {
+       "column": "geoboundaries_shape_id"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "chirps_season_district",
+   "name": "chirps_season_district",
+   "description": "CHIRPS v3.0 precipitation over the season of each district crop record",
+   "key": [
+    {
+     "@id": "chirps_season_district/district"
+    },
+    {
+     "@id": "chirps_season_district/crop"
+    },
+    {
+     "@id": "chirps_season_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/season_start",
+     "name": "season_start",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "season_start"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/season_end",
+     "name": "season_end",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "season_end"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/rain_max_pentad_mm",
+     "name": "rain_max_pentad_mm",
+     "description": "Largest pentad (5-6 day) precipitation total in the season (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "rain_max_pentad_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_season_district/dry_pentads",
+     "name": "dry_pentads",
+     "description": "Pentads with less than 5 mm in the season (pentads)",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_season_district_file"
+      },
+      "extract": {
+       "column": "dry_pentads"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "chirps_monthly_district",
+   "name": "chirps_monthly_district",
+   "description": "CHIRPS v3.0 monthly precipitation by district, 1982-2025",
+   "key": [
+    {
+     "@id": "chirps_monthly_district/district"
+    },
+    {
+     "@id": "chirps_monthly_district/year"
+    },
+    {
+     "@id": "chirps_monthly_district/month"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_monthly_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_monthly_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_monthly_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_monthly_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_monthly_district/month",
+     "name": "month",
+     "description": "month",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_monthly_district_file"
+      },
+      "extract": {
+       "column": "month"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "chirps_monthly_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "chirps_monthly_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "era5land_season_district",
+   "name": "era5land_season_district",
+   "description": "ERA5-Land climate over the season of each district crop record",
+   "key": [
+    {
+     "@id": "era5land_season_district/district"
+    },
+    {
+     "@id": "era5land_season_district/crop"
+    },
+    {
+     "@id": "era5land_season_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/season_start",
+     "name": "season_start",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "season_start"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/season_end",
+     "name": "season_end",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "season_end"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/t2m_mean_c",
+     "name": "t2m_mean_c",
+     "description": "ERA5-Land mean 2 m temperature, area-weighted over the unit (0.1 degree cells) (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "t2m_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/tmax_diurnal_c",
+     "name": "tmax_diurnal_c",
+     "description": "Highest and lowest hour of the mean diurnal cycle of ERA5-Land 2 m temperature (monthly means by hour of day); slightly below and above the mean daily maximum and minimum (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "tmax_diurnal_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/tmin_diurnal_c",
+     "name": "tmin_diurnal_c",
+     "description": "Highest and lowest hour of the mean diurnal cycle of ERA5-Land 2 m temperature (monthly means by hour of day); slightly below and above the mean daily maximum and minimum (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "tmin_diurnal_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/rh_mean_pct",
+     "name": "rh_mean_pct",
+     "description": "Relative humidity and vapour pressure deficit from monthly mean 2 m temperature and dew point (Magnus formula) (%, hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "rh_mean_pct"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/vpd_mean_hpa",
+     "name": "vpd_mean_hpa",
+     "description": "Relative humidity and vapour pressure deficit from monthly mean 2 m temperature and dew point (Magnus formula) (%, hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "vpd_mean_hpa"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/solar_mj_m2_day",
+     "name": "solar_mj_m2_day",
+     "description": "ERA5-Land surface solar radiation downwards, daily mean (MJ m-2 per day)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "solar_mj_m2_day"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_season_district/soil_moisture_m3m3",
+     "name": "soil_moisture_m3m3",
+     "description": "ERA5-Land volumetric soil water, layer 1 (0-7 cm) (m3 m-3)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_season_district_file"
+      },
+      "extract": {
+       "column": "soil_moisture_m3m3"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "era5land_monthly_district",
+   "name": "era5land_monthly_district",
+   "description": "ERA5-Land monthly climate by district, 1982-2025",
+   "key": [
+    {
+     "@id": "era5land_monthly_district/district"
+    },
+    {
+     "@id": "era5land_monthly_district/year"
+    },
+    {
+     "@id": "era5land_monthly_district/month"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/month",
+     "name": "month",
+     "description": "month",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "month"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/t2m_mean_c",
+     "name": "t2m_mean_c",
+     "description": "ERA5-Land mean 2 m temperature, area-weighted over the unit (0.1 degree cells) (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "t2m_mean_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/tmax_diurnal_c",
+     "name": "tmax_diurnal_c",
+     "description": "Highest and lowest hour of the mean diurnal cycle of ERA5-Land 2 m temperature (monthly means by hour of day); slightly below and above the mean daily maximum and minimum (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "tmax_diurnal_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/tmin_diurnal_c",
+     "name": "tmin_diurnal_c",
+     "description": "Highest and lowest hour of the mean diurnal cycle of ERA5-Land 2 m temperature (monthly means by hour of day); slightly below and above the mean daily maximum and minimum (degC)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "tmin_diurnal_c"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/rh_mean_pct",
+     "name": "rh_mean_pct",
+     "description": "Relative humidity and vapour pressure deficit from monthly mean 2 m temperature and dew point (Magnus formula) (%, hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "rh_mean_pct"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/vpd_mean_hpa",
+     "name": "vpd_mean_hpa",
+     "description": "Relative humidity and vapour pressure deficit from monthly mean 2 m temperature and dew point (Magnus formula) (%, hPa)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "vpd_mean_hpa"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/rain_total_mm",
+     "name": "rain_total_mm",
+     "description": "CRU TS precipitation total (mm)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "rain_total_mm"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/solar_mj_m2_day",
+     "name": "solar_mj_m2_day",
+     "description": "ERA5-Land surface solar radiation downwards, daily mean (MJ m-2 per day)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "solar_mj_m2_day"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "era5land_monthly_district/soil_moisture_m3m3",
+     "name": "soil_moisture_m3m3",
+     "description": "ERA5-Land volumetric soil water, layer 1 (0-7 cm) (m3 m-3)",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "era5land_monthly_district_file"
+      },
+      "extract": {
+       "column": "soil_moisture_m3m3"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "modis_season_district",
+   "name": "modis_season_district",
+   "description": "MODIS NDVI and EVI over the rice land of each district during the season of each crop record",
+   "key": [
+    {
+     "@id": "modis_season_district/district"
+    },
+    {
+     "@id": "modis_season_district/crop"
+    },
+    {
+     "@id": "modis_season_district/year"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/year",
+     "name": "year",
+     "description": "Calendar year of harvest: first year of the agricultural year for Aus, Aman and jute, second for Boro and potato",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/crop",
+     "name": "crop",
+     "description": "Aus, Aman, Boro (rice), Jute, Potato",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "crop"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/mask",
+     "name": "mask",
+     "description": "Cells averaged: rice_any (at least half rice in a 2017 season, Singha et al. 2019), aman or boro (at least half rice in that season)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "mask"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/season_start",
+     "name": "season_start",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "season_start"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/season_end",
+     "name": "season_end",
+     "description": "Season window of the crop and harvest year (metadata/crop_seasons.csv) (YYYY-MM)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "season_end"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/ndvi_max",
+     "name": "ndvi_max",
+     "description": "Largest and mean 16-day value over the composites starting in the season window with valid_share >= 0.1",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "ndvi_max"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/ndvi_mean",
+     "name": "ndvi_mean",
+     "description": "MODIS Terra MOD13A1 v061 (500 m) NDVI and EVI averaged over the valid mask cells of the unit",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "ndvi_mean"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/evi_max",
+     "name": "evi_max",
+     "description": "Largest and mean 16-day value over the composites starting in the season window with valid_share >= 0.1",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "evi_max"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/evi_mean",
+     "name": "evi_mean",
+     "description": "MODIS Terra MOD13A1 v061 (500 m) NDVI and EVI averaged over the valid mask cells of the unit",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "evi_mean"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/n_composites",
+     "name": "n_composites",
+     "description": "Composites used; composites starting in the season window",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "n_composites"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_season_district/n_composites_window",
+     "name": "n_composites_window",
+     "description": "Composites used; composites starting in the season window",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "modis_season_district_file"
+      },
+      "extract": {
+       "column": "n_composites_window"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "modis_vi_district",
+   "name": "modis_vi_district",
+   "description": "MODIS 16-day NDVI and EVI by district and rice mask, 2000-2025",
+   "key": [
+    {
+     "@id": "modis_vi_district/district"
+    },
+    {
+     "@id": "modis_vi_district/mask"
+    },
+    {
+     "@id": "modis_vi_district/start"
+    }
+   ],
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/start",
+     "name": "start",
+     "description": "First day of the MOD13A1 16-day composite (date)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "start"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/district",
+     "name": "district",
+     "description": "District (64, boundaries of 1984) or former district (23 BBS regions)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "district"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/mask",
+     "name": "mask",
+     "description": "Cells averaged: rice_any (at least half rice in a 2017 season, Singha et al. 2019), aman or boro (at least half rice in that season)",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "mask"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/ndvi_mean",
+     "name": "ndvi_mean",
+     "description": "MODIS Terra MOD13A1 v061 (500 m) NDVI and EVI averaged over the valid mask cells of the unit",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "ndvi_mean"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/evi_mean",
+     "name": "evi_mean",
+     "description": "MODIS Terra MOD13A1 v061 (500 m) NDVI and EVI averaged over the valid mask cells of the unit",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "evi_mean"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/valid_share",
+     "name": "valid_share",
+     "description": "Share of mask cells with good or marginal pixel reliability (clouds lower it); number of mask cells",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "valid_share"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "modis_vi_district/mask_cells",
+     "name": "mask_cells",
+     "description": "Share of mask cells with good or marginal pixel reliability (clouds lower it); number of mask cells",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "modis_vi_district_file"
+      },
+      "extract": {
+       "column": "mask_cells"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

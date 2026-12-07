@@ -1,0 +1,228 @@
+crop,fy,unit,action,reason,table,page,printed_area,printed_production,area,production
+Aman,1997-98,Rangpur,total_from_components,total production printed as 0,1.2.24,73,1441770.0,0.0,1441770.0,1139290.0
+Aus,1987-88,Bandarban,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,23235.0,13300.0,23235.0,
+Aus,1987-88,Chittagong,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,170545.0,50050.0,170545.0,
+Aus,1987-88,Comilla,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,454210.0,91399.0,454210.0,
+Aus,1987-88,Khagrachhari,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,10630.0,5140.0,10630.0,
+Aus,1987-88,Noakhali,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,358530.0,76482.0,358530.0,
+Aus,1987-88,Rangamati,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,12320.0,4519.0,12320.0,
+Aus,1987-88,Sylhet,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,353015.0,106477.0,353015.0,
+Aus,1987-88,Dhaka,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,283530.0,35201.0,283530.0,
+Aus,1987-88,Faridpur,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,649690.0,31419.0,649690.0,
+Aus,1987-88,Jamalpur,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,203925.0,22074.0,203925.0,
+Aus,1987-88,Kishoreganj,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,285670.0,72336.0,285670.0,
+Aus,1987-88,Mymensingh,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,446685.0,111629.0,446685.0,
+Aus,1987-88,Tangail,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,193050.0,12340.0,193050.0,
+Aus,1987-88,Barisal,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,576285.0,92870.0,576285.0,
+Aus,1987-88,Jessore,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,552800.0,63365.0,552800.0,
+Aus,1987-88,Khulna,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,102505.0,17695.0,102505.0,
+Aus,1987-88,Kushtia,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,418935.0,65223.0,418935.0,
+Aus,1987-88,Patuakhali,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,298585.0,27632.0,298585.0,
+Aus,1987-88,Bogra,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,77900.0,26423.0,77900.0,
+Aus,1987-88,Dinajpur,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,340840.0,54713.0,340840.0,
+Aus,1987-88,Pabna,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,206465.0,9750.0,206465.0,
+Aus,1987-88,Rajshahi,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,295115.0,26431.0,295115.0,
+Aus,1987-88,Rangpur,production_na,Local Aus production printed at about one tenth of plausible values in 21 of 23 regions (digit lost); the book's national series repeats the error,1.1.9,35,576225.0,99311.0,576225.0,
+Aus,1992-93,Bandarban,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Chittagong,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Comilla,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Khagrachhari,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Noakhali,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Rangamati,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Sylhet,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Dhaka,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Faridpur,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Jamalpur,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Kishoreganj,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Mymensingh,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Tangail,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Barisal,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Jessore,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Khulna,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Kushtia,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Patuakhali,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Bogra,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Dinajpur,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Pabna,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Rajshahi,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1992-93,Rangpur,drop,1992-93 block is a copy of 1991-92 in every region,1.1.11,37,,,,
+Aus,1995-96,Bandarban,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,5760.0,5170.0,26490.0,14840.0
+Aus,1995-96,Chittagong,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,44780.0,38580.0,72970.0,48540.0
+Aus,1995-96,Comilla,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,127280.0,94540.0,274470.0,128410.0
+Aus,1995-96,Khagrachhari,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,2820.0,2330.0,3920.0,2830.0
+Aus,1995-96,Noakhali,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,108820.0,72950.0,238430.0,107780.0
+Aus,1995-96,Rangamati,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,3970.0,3580.0,14490.0,8770.0
+Aus,1995-96,Sylhet,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,177920.0,140660.0,429960.0,234690.0
+Aus,1995-96,Dhaka,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,14490.0,8120.0,149400.0,46550.0
+Aus,1995-96,Faridpur,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,1390.0,1240.0,408990.0,135350.0
+Aus,1995-96,Jamalpur,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,19270.0,11760.0,146210.0,44880.0
+Aus,1995-96,Kishoreganj,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,103420.0,62850.0,138640.0,69760.0
+Aus,1995-96,Mymensingh,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,127530.0,90210.0,251880.0,109380.0
+Aus,1995-96,Tangail,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,10310.0,4820.0,115370.0,37650.0
+Aus,1995-96,Barisal,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,52250.0,31260.0,396380.0,124060.0
+Aus,1995-96,Jessore,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,50610.0,45130.0,198550.0,103690.0
+Aus,1995-96,Khulna,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,27580.0,22200.0,60290.0,41260.0
+Aus,1995-96,Kushtia,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,19110.0,18100.0,163180.0,85670.0
+Aus,1995-96,Patuakhali,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,38160.0,28540.0,193430.0,92760.0
+Aus,1995-96,Bogra,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,29800.0,20700.0,7080.0,2400.0
+Aus,1995-96,Dinajpur,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,53900.0,31270.0,97590.0,42460.0
+Aus,1995-96,Pabna,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,710.0,290.0,69980.0,21350.0
+Aus,1995-96,Rajshahi,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,89660.0,72560.0,171450.0,100890.0
+Aus,1995-96,Rangpur,total_from_local_hyv,Pajam and Total columns of 1995-96 overprinted with 1996-97 values; total = Local + HYV (Pajam about 0.2%),1.1.13,39,60480.0,32010.0,174080.0,67520.0
+Boro,2003-04,Bandarban,total_from_components,total area printed as 0,1.3.35,108,0.0,5200.0,4500.0,5200.0
+Jute,1983-84,Chittagong,cell_recovered,jute production cell blank; equals total (no mesta),2.6,135,,,145.0,310.0
+Jute,1984-85,Chittagong,cell_recovered,row lost one cell; values from the 1984-85 block,2.6,135,,,140.0,240.0
+Potato,1994-95,Bandarban,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Chittagong,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Comilla,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Khagrachhari,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Noakhali,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Rangamati,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Sylhet,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Dhaka,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Faridpur,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Jamalpur,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Kishoreganj,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Mymensingh,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Tangail,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Barisal,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Jessore,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Khulna,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Kushtia,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Patuakhali,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Bogra,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Dinajpur,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Pabna,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Rajshahi,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,1994-95,Rangpur,drop,1994-95 table is a copy of 1993-94,3.17,167,,,,
+Potato,2001-02,Rangpur,cell_recovered,Indian potato production cell blank; total printed,3.24,170,,,67420.0,220605.0
+Potato,2003-04,Chittagong,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Cox's Bazar,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Comilla,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Chandpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Brahmanbaria,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Noakhali,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Lakshmipur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Feni,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Sylhet,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Moulvibazar,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Sunamganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Habiganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Dhaka,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Gazipur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Manikganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Munshiganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Narayanganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Narsingdi,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Faridpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Rajbari,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Madaripur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Gopalganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Shariatpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Jamalpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Sherpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Kishoreganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Netrokona,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Barisal,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Jhalokati,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Pirojpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Bhola,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Jessore,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Jhenaidah,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Magura,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Narail,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Khulna,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Bagerhat,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Satkhira,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Kushtia,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Chuadanga,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Meherpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Patuakhali,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Barguna,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Bogra,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Joypurhat,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Dinajpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Thakurgaon,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Panchagarh,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Pabna,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Sirajganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Rajshahi,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Naogaon,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Natore,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Chapai Nawabganj,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Rangpur,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Gaibandha,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Kurigram,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Nilphamari,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Lalmonirhat,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,174,,,,
+Potato,2003-04,Bandarban,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Khagrachhari,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Rangamati,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,172,,,,
+Potato,2003-04,Mymensingh,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2003-04,Tangail,drop,"Table 3.26 prints identical blocks for 2003-04 and 2004-05; the values match the book's national production for 2004-05, not 2003-04",3.26,173,,,,
+Potato,2004-05,Chittagong,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,14288.0,68660.0,14288.0,68660.0
+Potato,2004-05,Cox's Bazar,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1855.0,10132.0,1855.0,10132.0
+Potato,2004-05,Comilla,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,28240.0,192754.0,28240.0,192754.0
+Potato,2004-05,Chandpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,24045.0,165784.0,24045.0,165784.0
+Potato,2004-05,Brahmanbaria,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,4963.0,26380.0,4963.0,26380.0
+Potato,2004-05,Noakhali,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1264.0,3903.0,1264.0,3903.0
+Potato,2004-05,Lakshmipur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,677.0,2757.0,677.0,2757.0
+Potato,2004-05,Feni,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,2019.0,8945.0,2019.0,8945.0
+Potato,2004-05,Sylhet,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,5279.0,20498.0,5279.0,20498.0
+Potato,2004-05,Moulvibazar,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,3854.0,13912.0,3854.0,13912.0
+Potato,2004-05,Sunamganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,3603.0,11187.0,3603.0,11187.0
+Potato,2004-05,Habiganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,7599.0,27640.0,7599.0,27640.0
+Potato,2004-05,Dhaka,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,3884.0,20966.0,3884.0,20966.0
+Potato,2004-05,Gazipur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1046.0,4004.0,1046.0,4004.0
+Potato,2004-05,Manikganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,4685.0,25834.0,4685.0,25834.0
+Potato,2004-05,Munshiganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,69890.0,755563.0,69890.0,755563.0
+Potato,2004-05,Narayanganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,5867.0,57559.0,5867.0,57559.0
+Potato,2004-05,Narsingdi,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,2642.0,11353.0,2642.0,11353.0
+Potato,2004-05,Faridpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1827.0,6862.0,1827.0,6862.0
+Potato,2004-05,Rajbari,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1113.0,4524.0,1113.0,4524.0
+Potato,2004-05,Madaripur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,2534.0,10965.0,2534.0,10965.0
+Potato,2004-05,Gopalganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1003.0,3419.0,1003.0,3419.0
+Potato,2004-05,Shariatpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,1622.0,7237.0,1622.0,7237.0
+Potato,2004-05,Jamalpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,11191.0,54795.0,11191.0,54795.0
+Potato,2004-05,Sherpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,4944.0,25160.0,4944.0,25160.0
+Potato,2004-05,Kishoreganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,7807.0,37956.0,7807.0,37956.0
+Potato,2004-05,Netrokona,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,5203.0,16847.0,5203.0,16847.0
+Potato,2004-05,Barisal,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,2940.0,14074.0,2940.0,14074.0
+Potato,2004-05,Jhalokati,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,805.0,4015.0,805.0,4015.0
+Potato,2004-05,Pirojpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,1698.0,8406.0,1698.0,8406.0
+Potato,2004-05,Bhola,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,2667.0,13069.0,2667.0,13069.0
+Potato,2004-05,Jessore,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,8456.0,75184.0,8456.0,75184.0
+Potato,2004-05,Jhenaidah,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,2899.0,15221.0,2899.0,15221.0
+Potato,2004-05,Magura,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,238.0,1329.0,238.0,1329.0
+Potato,2004-05,Narail,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,666.0,5537.0,666.0,5537.0
+Potato,2004-05,Khulna,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,2018.0,11873.0,2018.0,11873.0
+Potato,2004-05,Bagerhat,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,1406.0,8116.0,1406.0,8116.0
+Potato,2004-05,Satkhira,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,6847.0,41102.0,6847.0,41102.0
+Potato,2004-05,Kushtia,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,1280.0,5135.0,1280.0,5135.0
+Potato,2004-05,Chuadanga,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,3620.0,28340.0,3620.0,28340.0
+Potato,2004-05,Meherpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,5990.0,52517.0,5990.0,52517.0
+Potato,2004-05,Patuakhali,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,411.0,1080.0,411.0,1080.0
+Potato,2004-05,Barguna,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,304.0,725.0,304.0,725.0
+Potato,2004-05,Bogra,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,76575.0,407882.0,76575.0,407882.0
+Potato,2004-05,Joypurhat,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,73810.0,389396.0,73810.0,389396.0
+Potato,2004-05,Dinajpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,58034.0,297639.0,58034.0,297639.0
+Potato,2004-05,Thakurgaon,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,16178.0,97555.0,16178.0,97555.0
+Potato,2004-05,Panchagarh,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,12015.0,51502.0,12015.0,51502.0
+Potato,2004-05,Pabna,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,5926.0,24333.0,5926.0,24333.0
+Potato,2004-05,Sirajganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,6136.0,23714.0,6136.0,23714.0
+Potato,2004-05,Rajshahi,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,77635.0,435803.0,77635.0,435803.0
+Potato,2004-05,Naogaon,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,30062.0,130675.0,30062.0,130675.0
+Potato,2004-05,Natore,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,3087.0,11185.0,3087.0,11185.0
+Potato,2004-05,Chapai Nawabganj,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,5845.0,22327.0,5845.0,22327.0
+Potato,2004-05,Rangpur,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,74569.0,538005.0,74569.0,538005.0
+Potato,2004-05,Gaibandha,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,16279.0,98362.0,16279.0,98362.0
+Potato,2004-05,Kurigram,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,12923.0,79992.0,12923.0,79992.0
+Potato,2004-05,Nilphamari,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,32391.0,206466.0,32391.0,206466.0
+Potato,2004-05,Lalmonirhat,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,174,12813.0,69220.0,12813.0,69220.0
+Potato,2004-05,Bandarban,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1719.0,8756.0,1719.0,8756.0
+Potato,2004-05,Khagrachhari,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1241.0,2918.0,1241.0,2918.0
+Potato,2004-05,Rangamati,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,172,1967.0,7076.0,1967.0,7076.0
+Potato,2004-05,Mymensingh,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,10815.0,30623.0,10815.0,30623.0
+Potato,2004-05,Tangail,flag,values printed twice in Table 3.26 (under 2003-04 and 2004-05); assigned to 2004-05 by the national production series,3.26,173,11085.0,40628.0,11085.0,40628.0
+Potato,2009-10,Patuakhali,total_from_components,total area column shifted by one row,3.29,182,10480.0,12652.0,1673.0,12652.0
+Potato,2009-10,Barguna,total_from_components,total area column shifted by one row,3.29,182,1673.0,21068.0,2768.0,21068.0

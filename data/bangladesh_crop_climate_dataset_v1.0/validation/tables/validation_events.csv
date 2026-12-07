@@ -1,0 +1,5 @@
+event,crop,year,level,baseline_years,affected,change_affected_pct,change_other_pct,n_units,n_falling,worst,worst_pct,season_rain_vs_median
+1988 monsoon flood,Aman,1988,former,1985-1987,national,-16.016,,23,19,Tangail,-77.708,1.077
+1998 monsoon flood,Aman,1998,former,1995-1997,national,-18.653,,23,19,Tangail,-59.545,1.184
+2007 Cyclone Sidr,Aman,2007,district,2006,"Bagerhat, Barguna, Patuakhali, Pirojpur",-29.24,-9.544,64,43,Barguna,-40.286,1.494
+2017 haor flash flood,Boro,2017,district,2014-2016,"Sunamganj, Sylhet, Moulvibazar, Habiganj, Netrokona, Kishoreganj, Brahmanbaria",-29.049,-0.573,64,48,Sunamganj,-70.971,1.401

@@ -1,0 +1,121 @@
+crop,design,features,model,n,rmse,r2
+Aman,temporal,trend,Ridge,320,0.2414,0.772
+Aman,temporal,trend,Random forest,320,0.3261,0.5837
+Aman,temporal,trend,Gradient boosting,320,0.5352,-0.121
+Aman,temporal,cru,Ridge,320,0.24,0.7745
+Aman,temporal,cru,Random forest,320,0.4836,0.0848
+Aman,temporal,cru,Gradient boosting,320,0.5138,-0.0332
+Aman,temporal,climate,Ridge,320,0.267,0.721
+Aman,temporal,climate,Random forest,320,0.5446,-0.1608
+Aman,temporal,climate,Gradient boosting,320,0.642,-0.6133
+Aman,temporal,climate_ndvi,Ridge,320,0.2718,0.7108
+Aman,temporal,climate_ndvi,Random forest,320,0.4802,0.0974
+Aman,temporal,climate_ndvi,Gradient boosting,320,0.4928,0.0495
+Aman,spatial,trend,Ridge,1216,0.4888,0.1681
+Aman,spatial,trend,Random forest,1216,0.486,0.1778
+Aman,spatial,trend,Gradient boosting,1216,0.4859,0.178
+Aman,spatial,cru,Ridge,1216,0.4314,0.352
+Aman,spatial,cru,Random forest,1216,0.403,0.4344
+Aman,spatial,cru,Gradient boosting,1216,0.4122,0.4084
+Aman,spatial,climate,Ridge,1216,0.4691,0.234
+Aman,spatial,climate,Random forest,1216,0.423,0.3771
+Aman,spatial,climate,Gradient boosting,1216,0.434,0.3442
+Aman,spatial,climate_ndvi,Ridge,1216,0.4252,0.3707
+Aman,spatial,climate_ndvi,Random forest,1216,0.3984,0.4474
+Aman,spatial,climate_ndvi,Gradient boosting,1216,0.3998,0.4435
+Aus,temporal,trend,Ridge,311,0.3172,0.4824
+Aus,temporal,trend,Random forest,311,0.4258,0.0674
+Aus,temporal,trend,Gradient boosting,311,0.502,-0.296
+Aus,temporal,cru,Ridge,311,0.3337,0.4273
+Aus,temporal,cru,Random forest,311,0.4765,-0.168
+Aus,temporal,cru,Gradient boosting,311,0.5007,-0.2894
+Aus,temporal,climate,Ridge,311,0.3401,0.4051
+Aus,temporal,climate,Random forest,311,0.5677,-0.658
+Aus,temporal,climate,Gradient boosting,311,0.5428,-0.5158
+Aus,temporal,climate_ndvi,Ridge,311,0.3299,0.4402
+Aus,temporal,climate_ndvi,Random forest,311,0.5862,-0.7674
+Aus,temporal,climate_ndvi,Gradient boosting,311,0.5991,-0.8463
+Aus,spatial,trend,Ridge,1105,0.4852,0.3349
+Aus,spatial,trend,Random forest,1105,0.4838,0.3387
+Aus,spatial,trend,Gradient boosting,1105,0.484,0.3382
+Aus,spatial,cru,Ridge,1105,0.451,0.4253
+Aus,spatial,cru,Random forest,1105,0.4496,0.4289
+Aus,spatial,cru,Gradient boosting,1105,0.4698,0.3764
+Aus,spatial,climate,Ridge,1105,0.462,0.3969
+Aus,spatial,climate,Random forest,1105,0.4566,0.4108
+Aus,spatial,climate,Gradient boosting,1105,0.467,0.3837
+Aus,spatial,climate_ndvi,Ridge,1105,0.4738,0.3656
+Aus,spatial,climate_ndvi,Random forest,1105,0.4645,0.3902
+Aus,spatial,climate_ndvi,Gradient boosting,1105,0.4691,0.3781
+Boro,temporal,trend,Ridge,384,0.3157,0.4062
+Boro,temporal,trend,Random forest,384,0.3807,0.1369
+Boro,temporal,trend,Gradient boosting,384,0.446,-0.1847
+Boro,temporal,cru,Ridge,384,0.3136,0.4142
+Boro,temporal,cru,Random forest,384,0.4051,0.0225
+Boro,temporal,cru,Gradient boosting,384,0.4418,-0.1626
+Boro,temporal,climate,Ridge,384,0.4389,-0.1472
+Boro,temporal,climate,Random forest,384,0.4097,0.0003
+Boro,temporal,climate,Gradient boosting,384,0.4355,-0.1294
+Boro,temporal,climate_ndvi,Ridge,384,0.4416,-0.1614
+Boro,temporal,climate_ndvi,Random forest,384,0.3937,0.0769
+Boro,temporal,climate_ndvi,Gradient boosting,384,0.4154,-0.028
+Boro,spatial,trend,Ridge,1209,0.4417,0.1388
+Boro,spatial,trend,Random forest,1209,0.439,0.1493
+Boro,spatial,trend,Gradient boosting,1209,0.4391,0.1489
+Boro,spatial,cru,Ridge,1209,0.4495,0.1081
+Boro,spatial,cru,Random forest,1209,0.4342,0.1679
+Boro,spatial,cru,Gradient boosting,1209,0.4594,0.0685
+Boro,spatial,climate,Ridge,1209,0.4453,0.1248
+Boro,spatial,climate,Random forest,1209,0.4136,0.2448
+Boro,spatial,climate,Gradient boosting,1209,0.4205,0.2194
+Boro,spatial,climate_ndvi,Ridge,1209,0.4384,0.1518
+Boro,spatial,climate_ndvi,Random forest,1209,0.4212,0.2169
+Boro,spatial,climate_ndvi,Gradient boosting,1209,0.4487,0.1112
+Jute,temporal,trend,Ridge,228,1.6178,-0.1149
+Jute,temporal,trend,Random forest,228,1.5761,-0.0582
+Jute,temporal,trend,Gradient boosting,228,1.6072,-0.1004
+Jute,temporal,cru,Ridge,228,1.5708,-0.0511
+Jute,temporal,cru,Random forest,228,1.5744,-0.0559
+Jute,temporal,cru,Gradient boosting,228,1.7437,-0.2953
+Jute,temporal,climate,Ridge,228,1.6315,-0.1339
+Jute,temporal,climate,Random forest,228,1.5355,-0.0044
+Jute,temporal,climate,Gradient boosting,228,1.5943,-0.0828
+Jute,temporal,climate_ndvi,Ridge,228,1.6365,-0.1409
+Jute,temporal,climate_ndvi,Random forest,228,1.5097,0.0291
+Jute,temporal,climate_ndvi,Gradient boosting,228,1.4985,0.0433
+Jute,spatial,trend,Ridge,967,1.7693,0.0645
+Jute,spatial,trend,Random forest,967,1.7411,0.0941
+Jute,spatial,trend,Gradient boosting,967,1.7411,0.0941
+Jute,spatial,cru,Ridge,967,1.5582,0.2745
+Jute,spatial,cru,Random forest,967,1.5467,0.2851
+Jute,spatial,cru,Gradient boosting,967,1.6303,0.2058
+Jute,spatial,climate,Ridge,967,1.6442,0.1921
+Jute,spatial,climate,Random forest,967,1.4763,0.3487
+Jute,spatial,climate,Gradient boosting,967,1.5387,0.2925
+Jute,spatial,climate_ndvi,Ridge,967,1.6848,0.1518
+Jute,spatial,climate_ndvi,Random forest,967,1.5089,0.3196
+Jute,spatial,climate_ndvi,Gradient boosting,967,1.5772,0.2566
+Potato,temporal,trend,Ridge,309,2.6193,0.7064
+Potato,temporal,trend,Random forest,309,3.195,0.5631
+Potato,temporal,trend,Gradient boosting,309,4.9576,-0.0519
+Potato,temporal,cru,Ridge,309,2.6938,0.6894
+Potato,temporal,cru,Random forest,309,4.0043,0.3138
+Potato,temporal,cru,Gradient boosting,309,5.5155,-0.302
+Potato,temporal,climate,Ridge,309,2.9619,0.6245
+Potato,temporal,climate,Random forest,309,4.9512,-0.0492
+Potato,temporal,climate,Gradient boosting,309,5.1126,-0.1187
+Potato,temporal,climate_ndvi,Ridge,309,2.9913,0.617
+Potato,temporal,climate_ndvi,Random forest,309,4.4239,0.1624
+Potato,temporal,climate_ndvi,Gradient boosting,309,4.8714,-0.0156
+Potato,spatial,trend,Ridge,1092,4.8372,0.1451
+Potato,spatial,trend,Random forest,1092,4.8116,0.1542
+Potato,spatial,trend,Gradient boosting,1092,4.8114,0.1542
+Potato,spatial,cru,Ridge,1092,4.9768,0.0951
+Potato,spatial,cru,Random forest,1092,4.3865,0.297
+Potato,spatial,cru,Gradient boosting,1092,4.4424,0.279
+Potato,spatial,climate,Ridge,1092,4.4935,0.2623
+Potato,spatial,climate,Random forest,1092,4.2656,0.3352
+Potato,spatial,climate,Gradient boosting,1092,4.3338,0.3138
+Potato,spatial,climate_ndvi,Ridge,1092,4.3708,0.302
+Potato,spatial,climate_ndvi,Random forest,1092,4.4506,0.2763
+Potato,spatial,climate_ndvi,Gradient boosting,1092,4.4403,0.2796

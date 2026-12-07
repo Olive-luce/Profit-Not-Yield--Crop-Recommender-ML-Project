@@ -1,0 +1,727 @@
+{
+ "yb_rows_checked": 21023,
+ "yb_rows_all_checks_ok": 20544,
+ "yb_rows_valid": 20845,
+ "yb_editions": 13,
+ "edition_pairs_n": 3249,
+ "edition_pairs_identical": 3210,
+ "yb_national_n": 61,
+ "yb_national_within_01pct": 55,
+ "yb_national_max_dev_pct": 2.300756349133659,
+ "book_years_n": 132,
+ "book_within_02pct_of_series": 127,
+ "book_corrections": {
+  "drop": 110,
+  "flag": 64,
+  "production_na": 23,
+  "total_from_local_hyv": 23,
+  "total_from_components": 4,
+  "cell_recovered": 3
+ },
+ "book_corrected_values": 117,
+ "book_dropped_crop_years": [
+  "Aus 1992-93",
+  "Potato 1994-95",
+  "Potato 2003-04"
+ ],
+ "book_vs_yb_n": 1570,
+ "book_vs_yb_identical": 1323,
+ "book_vs_yb_national_identical": 22,
+ "book_vs_yb_national_n": 25,
+ "faostat_last_year": 2024,
+ "faostat": [
+  {
+   "crop": "Rice",
+   "measure": "Area",
+   "n": 39,
+   "first": 1984,
+   "last": 2024,
+   "r": 0.9873,
+   "ci_low": 0.9757,
+   "ci_high": 0.9934,
+   "r_changes": 0.9466,
+   "median_ratio": 1.0,
+   "ratio_min": 0.9534,
+   "ratio_max": 1.0172
+  },
+  {
+   "crop": "Rice",
+   "measure": "Production",
+   "n": 39,
+   "first": 1984,
+   "last": 2024,
+   "r": 0.9996,
+   "ci_low": 0.9993,
+   "ci_high": 0.9998,
+   "r_changes": 0.9694,
+   "median_ratio": 0.6666,
+   "ratio_min": 0.6195,
+   "ratio_max": 0.682
+  },
+  {
+   "crop": "Rice",
+   "measure": "Yield",
+   "n": 39,
+   "first": 1984,
+   "last": 2024,
+   "r": 0.9998,
+   "ci_low": 0.9996,
+   "ci_high": 0.9999,
+   "r_changes": 0.958,
+   "median_ratio": 0.6666,
+   "ratio_min": 0.6497,
+   "ratio_max": 0.6844
+  },
+  {
+   "crop": "Potato",
+   "measure": "Area",
+   "n": 39,
+   "first": 1984,
+   "last": 2024,
+   "r": 0.9967,
+   "ci_low": 0.9937,
+   "ci_high": 0.9983,
+   "r_changes": 0.7996,
+   "median_ratio": 1.0,
+   "ratio_min": 0.8067,
+   "ratio_max": 1.2254
+  },
+  {
+   "crop": "Potato",
+   "measure": "Production",
+   "n": 39,
+   "first": 1984,
+   "last": 2024,
+   "r": 0.9986,
+   "ci_low": 0.9973,
+   "ci_high": 0.9993,
+   "r_changes": 0.9047,
+   "median_ratio": 1.0,
+   "ratio_min": 0.7751,
+   "ratio_max": 1.0797
+  },
+  {
+   "crop": "Potato",
+   "measure": "Yield",
+   "n": 39,
+   "first": 1984,
+   "last": 2024,
+   "r": 0.9971,
+   "ci_low": 0.9945,
+   "ci_high": 0.9985,
+   "r_changes": 0.8185,
+   "median_ratio": 1.0,
+   "ratio_min": 0.8161,
+   "ratio_max": 1.0775
+  },
+  {
+   "crop": "Jute",
+   "measure": "Area",
+   "n": 39,
+   "first": 1983,
+   "last": 2024,
+   "r": 0.7155,
+   "ci_low": 0.5166,
+   "ci_high": 0.8411,
+   "r_changes": 0.3173,
+   "median_ratio": 1.0,
+   "ratio_min": 0.5388,
+   "ratio_max": 1.7023
+  },
+  {
+   "crop": "Jute",
+   "measure": "Production",
+   "n": 39,
+   "first": 1983,
+   "last": 2024,
+   "r": 0.8472,
+   "ci_low": 0.7256,
+   "ci_high": 0.9175,
+   "r_changes": 0.4037,
+   "median_ratio": 0.9919,
+   "ratio_min": 0.5695,
+   "ratio_max": 1.6365
+  },
+  {
+   "crop": "Jute",
+   "measure": "Yield",
+   "n": 39,
+   "first": 1983,
+   "last": 2024,
+   "r": 0.9208,
+   "ci_low": 0.8531,
+   "ci_high": 0.958,
+   "r_changes": 0.47,
+   "median_ratio": 0.992,
+   "ratio_min": 0.8053,
+   "ratio_max": 1.088
+  }
+ ],
+ "lag_test": [
+  {
+   "crop": "Rice",
+   "offset_years": -1,
+   "n": 36,
+   "r_changes": -0.107
+  },
+  {
+   "crop": "Rice",
+   "offset_years": 0,
+   "n": 36,
+   "r_changes": 0.969
+  },
+  {
+   "crop": "Rice",
+   "offset_years": 1,
+   "n": 35,
+   "r_changes": -0.142
+  },
+  {
+   "crop": "Potato",
+   "offset_years": -1,
+   "n": 37,
+   "r_changes": -0.298
+  },
+  {
+   "crop": "Potato",
+   "offset_years": 0,
+   "n": 36,
+   "r_changes": 0.905
+  },
+  {
+   "crop": "Potato",
+   "offset_years": 1,
+   "n": 35,
+   "r_changes": -0.157
+  },
+  {
+   "crop": "Jute",
+   "offset_years": -1,
+   "n": 36,
+   "r_changes": -0.204
+  },
+  {
+   "crop": "Jute",
+   "offset_years": 0,
+   "n": 37,
+   "r_changes": 0.404
+  },
+  {
+   "crop": "Jute",
+   "offset_years": 1,
+   "n": 36,
+   "r_changes": 0.336
+  }
+ ],
+ "usda": [
+  {
+   "measure": "Production",
+   "n": 39,
+   "r": 0.9884,
+   "r_changes": 0.7805,
+   "median_ratio": 0.9998
+  },
+  {
+   "measure": "Area",
+   "n": 39,
+   "r": 0.932,
+   "r_changes": 0.7623,
+   "median_ratio": 0.9838
+  }
+ ],
+ "events": [
+  {
+   "event": "1988 monsoon flood",
+   "crop": "Aman",
+   "year": 1988,
+   "level": "former",
+   "baseline_years": "1985-1987",
+   "affected": "national",
+   "change_affected_pct": -16.016,
+   "change_other_pct": NaN,
+   "n_units": 23,
+   "n_falling": 19,
+   "worst": "Tangail",
+   "worst_pct": -77.708,
+   "season_rain_vs_median": 1.077
+  },
+  {
+   "event": "1998 monsoon flood",
+   "crop": "Aman",
+   "year": 1998,
+   "level": "former",
+   "baseline_years": "1995-1997",
+   "affected": "national",
+   "change_affected_pct": -18.653,
+   "change_other_pct": NaN,
+   "n_units": 23,
+   "n_falling": 19,
+   "worst": "Tangail",
+   "worst_pct": -59.545,
+   "season_rain_vs_median": 1.184
+  },
+  {
+   "event": "2007 Cyclone Sidr",
+   "crop": "Aman",
+   "year": 2007,
+   "level": "district",
+   "baseline_years": "2006",
+   "affected": "Bagerhat, Barguna, Patuakhali, Pirojpur",
+   "change_affected_pct": -29.24,
+   "change_other_pct": -9.544,
+   "n_units": 64,
+   "n_falling": 43,
+   "worst": "Barguna",
+   "worst_pct": -40.286,
+   "season_rain_vs_median": 1.494
+  },
+  {
+   "event": "2017 haor flash flood",
+   "crop": "Boro",
+   "year": 2017,
+   "level": "district",
+   "baseline_years": "2014-2016",
+   "affected": "Sunamganj, Sylhet, Moulvibazar, Habiganj, Netrokona, Kishoreganj, Brahmanbaria",
+   "change_affected_pct": -29.049,
+   "change_other_pct": -0.573,
+   "n_units": 64,
+   "n_falling": 48,
+   "worst": "Sunamganj",
+   "worst_pct": -70.971,
+   "season_rain_vs_median": 1.401
+  }
+ ],
+ "gdhy": [
+  {
+   "comparison": "Aman vs GDHY main season",
+   "n_units": 23,
+   "median_r": 0.267,
+   "share_positive": 0.913
+  },
+  {
+   "comparison": "Boro vs GDHY second season",
+   "n_units": 23,
+   "median_r": 0.02,
+   "share_positive": 0.609
+  }
+ ],
+ "outliers_district_records": 190,
+ "outliers_former_records": 179,
+ "climate_vs_gsod": {
+  "CHIRPS": {
+   "rain": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3788,
+    "r_median": 0.7226368792467182,
+    "r_min": 0.3872650615059172,
+    "r_max": 0.8923400900858098,
+    "bias_median": 1.2634449431335413
+   }
+  },
+  "CRU TS": {
+   "rain": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3788,
+    "r_median": 0.6599790821311344,
+    "r_min": 0.13893693944477456,
+    "r_max": 0.8390176127194352,
+    "bias_median": 1.088361422907243
+   },
+   "tmax": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3110,
+    "r_median": 0.7132327356250159,
+    "r_min": 0.3994252095628651,
+    "r_max": 0.8560869691587384,
+    "bias_median": -0.733406937805012
+   },
+   "tmin": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3916,
+    "r_median": 0.7512095184551666,
+    "r_min": 0.5751047598757716,
+    "r_max": 0.8171142073051033,
+    "bias_median": -0.40866250272001026
+   }
+  },
+  "ERA5-Land": {
+   "rain": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3788,
+    "r_median": 0.6144515233981005,
+    "r_min": 0.06543978643066209,
+    "r_max": 0.7315271861536243,
+    "bias_median": 1.0860338585622924
+   },
+   "tmax": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3110,
+    "r_median": 0.8385402132332408,
+    "r_min": 0.6301314164697209,
+    "r_max": 0.9215488862525737,
+    "bias_median": -2.0362162696106965
+   },
+   "tmin": {
+    "stations": 27,
+    "districts": 25,
+    "months": 3916,
+    "r_median": 0.7842586073274906,
+    "r_min": 0.6212145458674141,
+    "r_max": 0.8334735071423729,
+    "bias_median": 0.3356018226988903
+   }
+  }
+ },
+ "cru_vs_gsod": {
+  "rain": {
+   "stations": 27,
+   "districts": 25,
+   "months": 3788,
+   "r_median": 0.6599790821311344,
+   "r_min": 0.13893693944477456,
+   "r_max": 0.8390176127194352,
+   "bias_median": 1.088361422907243
+  },
+  "tmax": {
+   "stations": 27,
+   "districts": 25,
+   "months": 3110,
+   "r_median": 0.7132327356250159,
+   "r_min": 0.3994252095628651,
+   "r_max": 0.8560869691587384,
+   "bias_median": -0.733406937805012
+  },
+  "tmin": {
+   "stations": 27,
+   "districts": 25,
+   "months": 3916,
+   "r_median": 0.7512095184551666,
+   "r_min": 0.5751047598757716,
+   "r_max": 0.8171142073051033,
+   "bias_median": -0.40866250272001026
+  }
+ },
+ "cru_support": {
+  "zero_tmx_share": 0.004616477272727273,
+  "zero_pre_share": 0.0004734848484848485,
+  "tmx_min_year": 2024,
+  "pre_min_year": 2001,
+  "pre_low_years": [
+   2001
+  ]
+ },
+ "satellite_rice_2017": {
+  "Aman": {
+   "n": 64,
+   "r": 0.8900718506821159,
+   "r_log": 0.9127055445879354,
+   "rho": 0.8845695970695968,
+   "national_ratio": 0.6903534181668562,
+   "median_ratio": 0.7145601035298708,
+   "n_big": 64
+  },
+  "Aus": {
+   "n": 64,
+   "r": 0.210680769795302,
+   "r_log": 0.08676478542482478,
+   "rho": 0.2151098901098901,
+   "national_ratio": 1.6440560585384332,
+   "median_ratio": 2.0030472133394506,
+   "n_big": 60
+  },
+  "Boro": {
+   "n": 64,
+   "r": 0.7132338412208783,
+   "r_log": 0.6681316422038744,
+   "rho": 0.7650183150183151,
+   "national_ratio": 0.735839017991211,
+   "median_ratio": 0.7601167622673799,
+   "n_big": 63
+  }
+ },
+ "asiariceyield4km": {
+  "district": {
+   "Aus": {
+    "season": "autumn",
+    "n": 525,
+    "units": 59,
+    "r": 0.8338320358867446,
+    "r_year_to_year": 0.7785905737674117,
+    "median_ratio": 2.3871469710117292
+   },
+   "Aman": {
+    "season": "spring",
+    "n": 611,
+    "units": 62,
+    "r": 0.8871006401229753,
+    "r_year_to_year": 0.7512424041104041,
+    "median_ratio": 2.440433136701924
+   },
+   "Boro": {
+    "season": "winter",
+    "n": 545,
+    "units": 62,
+    "r": 0.6782609030599087,
+    "r_year_to_year": 0.4635883827418772,
+    "median_ratio": 2.494510052570015
+   }
+  },
+  "former_district": {
+   "Aus": {
+    "season": "autumn",
+    "n": 425,
+    "units": 21,
+    "r": 0.8522062735999743,
+    "r_year_to_year": 0.8912470596038872,
+    "median_ratio": 2.397994541376389
+   },
+   "Aman": {
+    "season": "spring",
+    "n": 430,
+    "units": 21,
+    "r": 0.8427723585778993,
+    "r_year_to_year": 0.792927529606809,
+    "median_ratio": 2.467756816360131
+   },
+   "Boro": {
+    "season": "winter",
+    "n": 430,
+    "units": 21,
+    "r": 0.8323470375341475,
+    "r_year_to_year": 0.874944597511534,
+    "median_ratio": 2.5471814302619427
+   }
+  }
+ },
+ "spam2010": {
+  "Rice": {
+   "n": 64,
+   "r": 0.9275447673325015,
+   "r_log": 0.8613277427762221,
+   "total_ratio": 0.9921058718119957,
+   "spam_crop": "rice"
+  },
+  "Potato": {
+   "n": 62,
+   "r": 0.6086820423454063,
+   "r_log": 0.3998947362959135,
+   "total_ratio": 1.0010255672930684,
+   "spam_crop": "potato"
+  },
+  "Jute": {
+   "n": 52,
+   "r": 0.8176129898334581,
+   "r_log": 0.7595971187961608,
+   "total_ratio": 0.8357194634354198,
+   "spam_crop": "other fibres"
+  }
+ },
+ "benchmark": {
+  "Aman|temporal|trend": {
+   "n": 320,
+   "r2": 0.7719998488899511,
+   "rmse": 0.24136121567779806
+  },
+  "Aman|temporal|cru": {
+   "n": 320,
+   "r2": 0.7745028891410548,
+   "rmse": 0.24003269881268172
+  },
+  "Aman|temporal|climate": {
+   "n": 320,
+   "r2": 0.721008416761102,
+   "rmse": 0.26699029051952605
+  },
+  "Aman|temporal|climate_ndvi": {
+   "n": 320,
+   "r2": 0.7107781416330512,
+   "rmse": 0.27184132186412957
+  },
+  "Aman|spatial|trend": {
+   "n": 1216,
+   "r2": 0.17775566016311128,
+   "rmse": 0.48597195193705234
+  },
+  "Aman|spatial|cru": {
+   "n": 1216,
+   "r2": 0.4344440244869837,
+   "rmse": 0.4030403765612177
+  },
+  "Aman|spatial|climate": {
+   "n": 1216,
+   "r2": 0.37714139599334195,
+   "rmse": 0.4229660332205652
+  },
+  "Aman|spatial|climate_ndvi": {
+   "n": 1216,
+   "r2": 0.4474085433364188,
+   "rmse": 0.39839404789702204
+  },
+  "Aus|temporal|trend": {
+   "n": 311,
+   "r2": 0.482390591822197,
+   "rmse": 0.31722074110524257
+  },
+  "Aus|temporal|cru": {
+   "n": 311,
+   "r2": 0.42728865188999177,
+   "rmse": 0.3336786263111148
+  },
+  "Aus|temporal|climate": {
+   "n": 311,
+   "r2": 0.4051093106432674,
+   "rmse": 0.3400784249371761
+  },
+  "Aus|temporal|climate_ndvi": {
+   "n": 311,
+   "r2": 0.4402427299828897,
+   "rmse": 0.32988332707404383
+  },
+  "Aus|spatial|trend": {
+   "n": 1105,
+   "r2": 0.33871573919377107,
+   "rmse": 0.48375895277654585
+  },
+  "Aus|spatial|cru": {
+   "n": 1105,
+   "r2": 0.4288887172317116,
+   "rmse": 0.449567898113648
+  },
+  "Aus|spatial|climate": {
+   "n": 1105,
+   "r2": 0.4108380078749353,
+   "rmse": 0.45661721759571733
+  },
+  "Aus|spatial|climate_ndvi": {
+   "n": 1105,
+   "r2": 0.3902162010674456,
+   "rmse": 0.46453972997775655
+  },
+  "Boro|temporal|trend": {
+   "n": 384,
+   "r2": 0.4062435678566926,
+   "rmse": 0.31574309825778085
+  },
+  "Boro|temporal|cru": {
+   "n": 384,
+   "r2": 0.41417327095639744,
+   "rmse": 0.31362761397582745
+  },
+  "Boro|temporal|climate": {
+   "n": 384,
+   "r2": -0.147185876821176,
+   "rmse": 0.4388808166472622
+  },
+  "Boro|temporal|climate_ndvi": {
+   "n": 384,
+   "r2": -0.16140534052897904,
+   "rmse": 0.4415924218706067
+  },
+  "Boro|spatial|trend": {
+   "n": 1209,
+   "r2": 0.14934504281064653,
+   "rmse": 0.4390049841204143
+  },
+  "Boro|spatial|cru": {
+   "n": 1209,
+   "r2": 0.16794108804299346,
+   "rmse": 0.43417995630238104
+  },
+  "Boro|spatial|climate": {
+   "n": 1209,
+   "r2": 0.24478374612528986,
+   "rmse": 0.41364558803571017
+  },
+  "Boro|spatial|climate_ndvi": {
+   "n": 1209,
+   "r2": 0.21687930824860513,
+   "rmse": 0.421218155340896
+  },
+  "Jute|temporal|trend": {
+   "n": 228,
+   "r2": -0.11493121215602242,
+   "rmse": 1.6177581541451427
+  },
+  "Jute|temporal|cru": {
+   "n": 228,
+   "r2": -0.05114033747265068,
+   "rmse": 1.5707964531068528
+  },
+  "Jute|temporal|climate": {
+   "n": 228,
+   "r2": -0.13393028755871672,
+   "rmse": 1.631483697606651
+  },
+  "Jute|temporal|climate_ndvi": {
+   "n": 228,
+   "r2": -0.14089629220120736,
+   "rmse": 1.6364873218087292
+  },
+  "Jute|spatial|trend": {
+   "n": 967,
+   "r2": 0.09407688347544518,
+   "rmse": 1.7411485680655374
+  },
+  "Jute|spatial|cru": {
+   "n": 967,
+   "r2": 0.28507828869939655,
+   "rmse": 1.5467474271060726
+  },
+  "Jute|spatial|climate": {
+   "n": 967,
+   "r2": 0.3487438475829666,
+   "rmse": 1.4762709666304175
+  },
+  "Jute|spatial|climate_ndvi": {
+   "n": 967,
+   "r2": 0.31962888845651194,
+   "rmse": 1.5089091488643622
+  },
+  "Potato|temporal|trend": {
+   "n": 309,
+   "r2": 0.7063784426529267,
+   "rmse": 2.6192606195131938
+  },
+  "Potato|temporal|cru": {
+   "n": 309,
+   "r2": 0.6894385978635922,
+   "rmse": 2.693757420738106
+  },
+  "Potato|temporal|climate": {
+   "n": 309,
+   "r2": 0.6245321719347381,
+   "rmse": 2.9619048966044152
+  },
+  "Potato|temporal|climate_ndvi": {
+   "n": 309,
+   "r2": 0.6170439598818145,
+   "rmse": 2.991294733590843
+  },
+  "Potato|spatial|trend": {
+   "n": 1092,
+   "r2": 0.15415807527297365,
+   "rmse": 4.81159196076993
+  },
+  "Potato|spatial|cru": {
+   "n": 1092,
+   "r2": 0.29701622544454764,
+   "rmse": 4.3864869080864874
+  },
+  "Potato|spatial|climate": {
+   "n": 1092,
+   "r2": 0.3352180302030545,
+   "rmse": 4.265636097048189
+  },
+  "Potato|spatial|climate_ndvi": {
+   "n": 1092,
+   "r2": 0.2763010647944618,
+   "rmse": 4.450647039033911
+  }
+ }
+}

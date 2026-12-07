@@ -1,0 +1,3 @@
+# Baseline yield models
+
+Produced by `scripts/benchmark.py` on the district panel (records with at least 1,000 acres). Target: yield per hectare (t per ha; jute bales per ha). Designs: `temporal` (train harvest years to 2019, test 2020-2025) and `spatial` (five folds grouped by former district). Feature sets, each adding to the previous: `trend` (year, plus district in the temporal design), `cru` (six CRU TS season variables), `climate` (CHIRPS and ERA5-Land season variables) and `climate_ndvi` (MODIS season NDVI and EVI). Models are untuned. `benchmark_table.csv` holds the model reported in the paper for each design (ridge for `temporal`, random forest for `spatial`), chosen before the runs; `benchmark_results.csv` holds all models.
